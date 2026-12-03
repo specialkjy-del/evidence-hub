@@ -1,0 +1,44 @@
+[
+  {
+    "id": "neck",
+    "name": "목",
+    "en": "Neck",
+    "query": "(\"neck pain\"[tiab] OR \"cervical pain\"[tiab] OR \"forward head\"[tiab] OR whiplash[tiab] OR \"cervical radiculopathy\"[tiab] OR \"cervicogenic headache\"[tiab])"
+  },
+  {
+    "id": "shoulder",
+    "name": "어깨",
+    "en": "Shoulder",
+    "query": "(\"shoulder pain\"[tiab] OR \"rotator cuff\"[tiab] OR \"frozen shoulder\"[tiab] OR \"adhesive capsulitis\"[tiab] OR \"subacromial\"[tiab] OR \"shoulder instability\"[tiab])"
+  },
+  {
+    "id": "lowback",
+    "name": "허리",
+    "en": "Low back",
+    "query": "(\"low back pain\"[tiab] OR \"lumbar\"[tiab] OR sciatica[tiab] OR \"lumbar radiculopathy\"[tiab] OR \"spinal stenosis\"[tiab])"
+  },
+  {
+    "id": "hip",
+    "name": "고관절",
+    "en": "Hip",
+    "query": "(\"hip pain\"[tiab] OR \"hip osteoarthritis\"[tiab] OR \"femoroacetabular impingement\"[tiab] OR \"gluteal tendinopathy\"[tiab] OR \"hip arthroplasty\"[tiab])"
+  },
+  {
+    "id": "knee",
+    "name": "무릎",
+    "en": "Knee",
+    "query": "(\"knee osteoarthritis\"[tiab] OR \"knee pain\"[tiab] OR \"anterior cruciate ligament\"[tiab] OR meniscus[tiab] OR meniscal[tiab] OR \"patellofemoral\"[tiab] OR \"knee arthroplasty\"[tiab])"
+  },
+  {
+    "id": "ankle",
+    "name": "발목·발",
+    "en": "Ankle & Foot",
+    "query": "(\"ankle sprain\"[tiab] OR \"ankle instability\"[tiab] OR \"achilles\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"plantar heel pain\"[tiab])"
+  },
+  {
+    "id": "general",
+    "name": "여러 부위",
+    "en": "Multiple regions",
+    "query": ""
+  }
+]

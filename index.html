@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부위별 근거 허브</title>
+<meta name="description" content="근골격계 물리치료 가이드라인과 새 논문을 신체 부위별로 정리한 교육용 근거 허브">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+  :root {
+    --navy: #0F2A3D; --navy2: #18394F; --ivory: #F5F2EC; --paper: #FFFFFF;
+    --coral: #FF7A59; --coral-dark: #B8432A; --teal: #3FB8AF;
+    --text: #0F2A3D; --muted: #4A5B68; --line: #E2DDD3;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ivory); color: var(--text); font-family: 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif; line-height: 1.6; }
+  a { color: var(--coral-dark); }
+  header { background: var(--navy); color: var(--ivory); padding: 40px 20px 28px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  header .wrap { padding: 0; }
+  .eyebrow { color: var(--coral); font-weight: 700; font-size: 14px; letter-spacing: .03em; margin: 0 0 8px; }
+  h1 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 42px); font-weight: 900; letter-spacing: -0.02em; }
+  header p.sub { margin: 0; color: #C9D6DF; font-size: 16px; }
+  .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .stat { background: var(--navy2); border-radius: 12px; padding: 8px 14px; font-size: 14px; color: #E4ECF1; }
+  .stat b { color: var(--coral); font-size: 18px; margin-right: 4px; }
+  nav.regions { position: sticky; top: 0; z-index: 5; background: var(--ivory); border-bottom: 1px solid var(--line); }
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding: 14px 0; scrollbar-width: thin; }
+  .chip { flex: 0 0 auto; border: 2px solid var(--navy); background: var(--paper); color: var(--navy); border-radius: 999px; padding: 8px 16px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; min-height: 44px; }
+  .chip[aria-pressed="true"] { background: var(--navy); color: var(--ivory); }
+  .chip .n { font-weight: 500; opacity: .75; margin-left: 4px; font-size: 13px; }
+  .tabs { display: flex; gap: 4px; margin: 24px 0 0; border-bottom: 2px solid var(--line); }
+  .tab { border: 0; background: none; font: inherit; font-size: 17px; font-weight: 700; color: var(--muted); padding: 12px 16px; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -2px; min-height: 44px; }
+  .tab[aria-selected="true"] { color: var(--navy); border-bottom-color: var(--coral); }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 18px 0; }
+  .toolbar label { font-size: 14px; color: var(--muted); }
+  select, input[type="search"] { font: inherit; font-size: 15px; padding: 10px 12px; border: 1.5px solid #C9C2B5; border-radius: 10px; background: var(--paper); color: var(--text); min-height: 44px; }
+  input[type="search"] { flex: 1 1 240px; }
+  .list { display: grid; gap: 16px; padding-bottom: 40px; }
+  .card { background: var(--paper); border-radius: 18px; padding: 22px 24px; border: 1px solid var(--line); }
+  .card h3 { margin: 6px 0 6px; font-size: 18px; line-height: 1.45; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+  .badge { font-size: 12px; font-weight: 700; border-radius: 6px; padding: 3px 8px; background: #EEF2F4; color: var(--navy); }
+  .badge.region { background: var(--navy); color: var(--ivory); }
+  .badge.new { background: var(--coral); color: var(--navy); }
+  .badge.pending { background: #FBE3DC; color: var(--coral-dark); }
+  .badge.done { background: #DDF2F0; color: #1D5E59; }
+  details { margin-top: 12px; }
+  summary { cursor: pointer; font-weight: 700; color: var(--coral-dark); min-height: 32px; }
+  dl { display: grid; grid-template-columns: 96px 1fr; gap: 8px 14px; margin: 12px 0 0; font-size: 15px; }
+  dt { font-weight: 700; color: var(--muted); }
+  dd { margin: 0; }
+  .clinical { margin-top: 14px; background: #FFF4EF; border-radius: 12px; padding: 12px 14px; font-size: 15px; }
+  .clinical b { color: var(--coral-dark); }
+  .group { margin-top: 14px; }
+  .group h4 { margin: 0 0 8px; font-size: 16px; }
+  .rec { display: flex; gap: 10px; align-items: flex-start; margin: 6px 0; font-size: 15px; }
+  .grade { flex: 0 0 auto; min-width: 40px; text-align: center; font-weight: 900; font-size: 13px; border-radius: 6px; padding: 2px 6px; background: var(--navy); color: var(--ivory); }
+  .grade.A { background: #1D5E59; } .grade.B { background: var(--coral); color: var(--navy); } .grade.C { background: #C9D6DF; color: var(--navy); }
+  .links { margin-top: 12px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; font-weight: 700; }
+  .empty { background: var(--paper); border: 2px dashed #C9C2B5; border-radius: 18px; padding: 28px; text-align: center; color: var(--muted); }
+  footer { background: var(--navy); color: #C9D6DF; font-size: 14px; padding: 28px 20px; }
+  footer p { margin: 4px 0; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  @media (max-width: 600px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } .card { padding: 18px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow" id="org">근거 기반 물리치료</p>
+    <h1 id="title">부위별 근거 허브</h1>
+    <p class="sub" id="subtitle">근골격계 물리치료 가이드라인과 새 논문을 부위별로 정리합니다</p>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </div>
+</header>
+
+<nav class="regions" aria-label="신체 부위">
+  <div class="wrap"><div class="chips" id="chips"></div></div>
+</nav>
+
+<main class="wrap">
+  <div class="tabs" role="tablist" aria-label="자료 종류">
+    <button class="tab" role="tab" id="tab-guidelines" aria-selected="true" aria-controls="panel">가이드라인</button>
+    <button class="tab" role="tab" id="tab-papers" aria-selected="false" aria-controls="panel">논문</button>
+  </div>
+
+  <div class="toolbar" id="toolbar">
+    <label class="sr" for="q">검색</label>
+    <input type="search" id="q" placeholder="제목, 저널, 요약 내용으로 검색">
+    <span id="paper-filters">
+      <label for="type">유형</label>
+      <select id="type">
+        <option value="all">전체</option>
+        <option value="guideline">가이드라인</option>
+        <option value="sr">체계적 문헌고찰·메타분석</option>
+        <option value="rct">무작위 대조연구(RCT)</option>
+      </select>
+      <label for="status">요약</label>
+      <select id="status">
+        <option value="all">전체</option>
+        <option value="done">요약 완료</option>
+        <option value="pending">요약 대기</option>
+        <option value="new">최근 7일 새 논문</option>
+      </select>
+    </span>
+  </div>
+
+  <section id="panel" class="list" role="tabpanel" aria-labelledby="tab-guidelines"></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p id="disclaimer"></p>
+    <p id="updated"></p>
+    <p id="contact"></p>
+  </div>
+</footer>
+
+<script>
+const state = { region: 'all', tab: 'guidelines', q: '', type: 'all', status: 'all' };
+let DATA = { config: {}, regions: [], guidelines: [], papers: [], meta: {} };
+
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const regionName = (id) => (DATA.regions.find((r) => r.id === id) || {}).name || id;
+const daysAgo = (iso) => (Date.now() - new Date(iso + 'T00:00:00').getTime()) / 86400000;
+
+function typeKey(types = []) {
+  const t = types.join(' ');
+  if (/Guideline/.test(t)) return 'guideline';
+  if (/Systematic Review|Meta-Analysis/.test(t)) return 'sr';
+  if (/Randomized Controlled Trial/.test(t)) return 'rct';
+  return 'other';
+}
+const typeLabel = { guideline: '가이드라인', sr: '체계적 문헌고찰·메타분석', rct: 'RCT', other: '기타' };
+
+async function load(name) {
+  const res = await fetch(`data/${name}.json`, { cache: 'no-store' });
+  if (!res.ok) throw new Error(name);
+  return res.json();
+}
+
+async function init() {
+  try {
+    const [config, regions, guidelines, papers, meta] = await Promise.all(
+      ['config', 'regions', 'guidelines', 'papers', 'meta'].map((n) => load(n).catch(() => (n === 'config' || n === 'meta' ? {} : [])))
+    );
+    DATA = { config, regions, guidelines, papers, meta };
+  } catch (e) {
+    document.getElementById('panel').innerHTML = '<div class="empty">자료를 불러오지 못했습니다. 웹 서버(GitHub Pages 등)에서 열었는지 확인하세요.</div>';
+    return;
+  }
+  const c = DATA.config;
+  if (c.siteTitle) { document.getElementById('title').textContent = c.siteTitle; document.title = c.siteTitle; }
+  if (c.subtitle) document.getElementById('subtitle').textContent = c.subtitle;
+  if (c.organization) document.getElementById('org').textContent = c.organization;
+  document.getElementById('disclaimer').textContent = c.disclaimer || '';
+  document.getElementById('contact').textContent = c.contact ? `문의: ${c.contact}` : '';
+  document.getElementById('updated').textContent = DATA.meta.lastUpdate ? `논문 자동 수집 마지막 실행: ${DATA.meta.lastUpdate}` : '';
+
+  const fromHash = location.hash.replace('#', '');
+  if (fromHash && (fromHash === 'all' || DATA.regions.some((r) => r.id === fromHash))) state.region = fromHash;
+
+  renderStats();
+  renderChips();
+  bind();
+  render();
+}
+
+function renderStats() {
+  const done = DATA.papers.filter((p) => p.summary).length;
+  const fresh = DATA.papers.filter((p) => p.added && daysAgo(p.added) <= 7).length;
+  document.getElementById('stats').innerHTML =
+    `<span class="stat"><b>${DATA.guidelines.length}</b>가이드라인</span>` +
+    `<span class="stat"><b>${DATA.papers.length}</b>논문</span>` +
+    `<span class="stat"><b>${done}</b>요약 완료</span>` +
+    `<span class="stat"><b>${fresh}</b>최근 7일 새 논문</span>`;
+}
+
+function count(regionId) {
+  const inR = (x) => regionId === 'all' || x.region === regionId;
+  return DATA.guidelines.filter(inR).length + DATA.papers.filter(inR).length;
+}
+
+function renderChips() {
+  const all = [{ id: 'all', name: '전체' }, ...DATA.regions];
+  document.getElementById('chips').innerHTML = all
+    .map((r) => `<button class="chip" data-region="${esc(r.id)}" aria-pressed="${state.region === r.id}">${esc(r.name)}<span class="n">${count(r.id)}</span></button>`)
+    .join('');
+}
+
+function bind() {
+  document.getElementById('chips').addEventListener('click', (e) => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    state.region = b.dataset.region;
+    history.replaceState(null, '', state.region === 'all' ? location.pathname : '#' + state.region);
+    document.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', c === b));
+    render();
+  });
+  document.querySelectorAll('.tab').forEach((t) => t.addEventListener('click', () => {
+    state.tab = t.id === 'tab-papers' ? 'papers' : 'guidelines';
+    document.querySelectorAll('.tab').forEach((x) => x.setAttribute('aria-selected', x === t));
+    document.getElementById('panel').setAttribute('aria-labelledby', t.id);
+    render();
+  }));
+  document.getElementById('q').addEventListener('input', (e) => { state.q = e.target.value.trim().toLowerCase(); render(); });
+  document.getElementById('type').addEventListener('change', (e) => { state.type = e.target.value; render(); });
+  document.getElementById('status').addEventListener('change', (e) => { state.status = e.target.value; render(); });
+}
+
+const matchQ = (obj) => !state.q || JSON.stringify(obj).toLowerCase().includes(state.q);
+const inRegion = (x) => state.region === 'all' || x.region === state.region;
+
+function guidelineCard(g) {
+  const groups = (g.groups || []).map((grp) => `
+    <div class="group"><h4>${esc(grp.name)}</h4>
+      ${(grp.recs || []).map((r) => `<div class="rec"><span class="grade ${esc(r.grade)}">${esc(r.grade)}</span><span>${esc(r.text)}</span></div>`).join('')}
+    </div>`).join('');
+  return `<article class="card">
+    <div class="badges"><span class="badge region">${esc(regionName(g.region))}</span><span class="badge">${esc(g.org)}</span><span class="badge">${esc(g.year)}</span></div>
+    <h3>${esc(g.title)}</h3>
+    <div class="meta">${esc(g.citation)}</div>
+    ${groups}
+    ${g.clinical ? `<div class="clinical"><b>임상 적용</b> · ${esc(g.clinical)}</div>` : ''}
+    ${g.note ? `<p class="meta" style="margin:10px 0 0">${esc(g.note)}</p>` : ''}
+    <div class="links">${g.url ? `<a href="${esc(g.url)}" target="_blank" rel="noopener">원문 보기 ↗</a>` : ''}<span class="meta">검토: ${esc(g.reviewer || '-')} · ${esc(g.reviewed || '')}</span></div>
+  </article>`;
+}
+
+function paperCard(p) {
+  const tk = typeKey(p.types);
+  const isNew = p.added && daysAgo(p.added) <= 7;
+  const s = p.summary;
+  const body = s
+    ? `<details><summary>요약 보기</summary><dl>
+        ${s.question ? `<dt>연구 질문</dt><dd>${esc(s.question)}</dd>` : ''}
+        ${s.design ? `<dt>대상·방법</dt><dd>${esc(s.design)}</dd>` : ''}
+        ${s.findings ? `<dt>주요 결과</dt><dd>${esc(s.findings)}</dd>` : ''}
+        ${s.level ? `<dt>근거 수준</dt><dd>${esc(s.level)}</dd>` : ''}
+      </dl>${s.clinical ? `<div class="clinical"><b>임상 적용</b> · ${esc(s.clinical)}</div>` : ''}</details>`
+    : `<p class="meta" style="margin:12px 0 0">아직 요약이 없습니다. 원문을 읽고 검토자가 요약을 작성합니다.</p>`;
+  return `<article class="card">
+    <div class="badges">
+      <span class="badge region">${esc(regionName(p.region))}</span>
+      <span class="badge">${esc(typeLabel[tk])}</span>
+      ${isNew ? '<span class="badge new">NEW</span>' : ''}
+      <span class="badge ${s ? 'done' : 'pending'}">${s ? '요약 완료' : '요약 대기'}</span>
+    </div>
+    <h3>${esc(p.title)}</h3>
+    <div class="meta">${esc(p.authors)} · ${esc(p.journal)} · ${esc(p.year ?? '')}</div>
+    ${body}
+    <div class="links">
+      ${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${p.pmid ? 'PubMed' : '원문'} ↗</a>` : ''}
+      ${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI ↗</a>` : ''}
+      ${s && s.reviewer ? `<span class="meta">검토: ${esc(s.reviewer)}</span>` : ''}
+    </div>
+  </article>`;
+}
+
+function render() {
+  document.getElementById('paper-filters').hidden = state.tab !== 'papers';
+  const panel = document.getElementById('panel');
+  let html = '';
+  if (state.tab === 'guidelines') {
+    const list = DATA.guidelines.filter(inRegion).filter(matchQ);
+    html = list.length ? list.map(guidelineCard).join('')
+      : `<div class="empty">이 부위의 가이드라인 요약이 아직 없습니다.<br>data/guidelines.json에 추가하면 여기에 나타납니다.</div>`;
+  } else {
+    let list = DATA.papers.filter(inRegion).filter(matchQ);
+    if (state.type !== 'all') list = list.filter((p) => typeKey(p.types) === state.type);
+    if (state.status === 'done') list = list.filter((p) => p.summary);
+    if (state.status === 'pending') list = list.filter((p) => !p.summary);
+    if (state.status === 'new') list = list.filter((p) => p.added && daysAgo(p.added) <= 7);
+    list.sort((a, b) => (b.added || '').localeCompare(a.added || '') || (b.year || 0) - (a.year || 0));
+    html = list.length ? list.map(paperCard).join('') : `<div class="empty">조건에 맞는 논문이 없습니다.</div>`;
+  }
+  panel.innerHTML = html;
+}
+
+init();
+</script>
+</body>
+</html>

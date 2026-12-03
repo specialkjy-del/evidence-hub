@@ -1,0 +1,173 @@
+[
+  {
+    "pmid": "31773477",
+    "region": "neck",
+    "title": "The Relationship Between Forward Head Posture and Neck Pain: a Systematic Review and Meta-Analysis",
+    "authors": "Mahmoud NF, et al.",
+    "journal": "Curr Rev Musculoskelet Med",
+    "year": 2019,
+    "types": ["Systematic Review", "Meta-Analysis"],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31773477/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "전방머리자세(거북목)와 목 통증은 관련이 있는가?",
+      "design": "단면 연구 15편 메타분석",
+      "findings": "목 통증이 있는 성인은 통증 없는 성인보다 거북목이 더 심했다(평균 차이 4.84). 성인에서 머리척추각(CVA)은 통증 강도와 r = −0.55, 기능장애와 r = −0.42의 상관. 청소년에서는 유의한 차이가 없었다.",
+      "level": "단면 연구의 메타분석 (인과 판단 불가)",
+      "clinical": "거북목은 통증의 원인이라기보다 평가의 단서로 본다. 나이가 중요한 교란 변수였다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
+    "pmid": "",
+    "region": "neck",
+    "title": "Therapeutic Exercise for Forward Head Posture in Neck Pain Patients: A Systematic Review and Meta-Analysis",
+    "authors": "Xing Y, Wang R, Zhao X, Xu A",
+    "journal": "J Pain Res",
+    "year": 2026,
+    "types": ["Systematic Review", "Meta-Analysis"],
+    "url": "https://www.dovepress.com/therapeutic-exercise-for-forward-head-posture-in-neck-pain-patients-a--peer-reviewed-fulltext-article-JPR",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "치료적 운동은 목 통증이 있는 거북목 환자의 자세와 통증을 개선하는가?",
+      "design": "RCT 10편(550명) 메타분석",
+      "findings": "대조군 대비 머리척추각 평균 3.38° 개선, 통증 강도 평균 1.42 감소. 8주 이상 운동에서 개선 폭이 더 클 수 있음.",
+      "level": "RCT 메타분석, 근거 확실성 낮음~중간",
+      "clinical": "자세 교정 운동은 8주 이상 꾸준히 처방한다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
+    "pmid": "30107937",
+    "region": "neck",
+    "title": "Effectiveness of Therapeutic Exercise on Forward Head Posture: A Systematic Review and Meta-analysis",
+    "authors": "Sheikhhoseini R, et al.",
+    "journal": "J Manipulative Physiol Ther",
+    "year": 2018,
+    "types": ["Systematic Review", "Meta-Analysis"],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30107937/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "교정 운동은 전방머리자세의 자세 변수와 통증을 바꾸는가?",
+      "design": "체계적 문헌고찰 및 메타분석 (CVA, 머리각, 통증 강도)",
+      "findings": "거북목과 근골격계 통증의 관계, 그리고 운동 후 두 가지가 함께 좋아지는 기전은 아직 밝혀지지 않았다고 결론.",
+      "level": "메타분석",
+      "clinical": "자세 각도 개선을 곧 통증 개선으로 설명하지 않는다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
+    "pmid": "37830641",
+    "region": "neck",
+    "title": "Treatment of Chronic Neck Pain in Patients with Forward Head Posture: A Systematic Narrative Review",
+    "authors": "[저자 확인 필요]",
+    "journal": "Healthcare (Basel)",
+    "year": 2023,
+    "types": ["Review"],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37830641/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "거북목이 있는 만성 목 통증 환자에게 어떤 치료가 효과적인가?",
+      "design": "체계적 서술 문헌고찰, 16편 (운동 11편, 도수치료 5편)",
+      "findings": "자세 교정 운동과 도수치료 프로그램 모두 통증과 기능장애를 개선했다.",
+      "level": "서술적 문헌고찰 (메타분석 아님)",
+      "clinical": "운동과 도수치료를 함께 고려한다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
+    "pmid": "39791243",
+    "region": "neck",
+    "title": "Recommendations for Mobilization and Manipulation Treatment and Screening for Vascular Complications in Clinical Practice Guidelines for Neck Pain: A Systematic Review",
+    "authors": "Peters R, et al.",
+    "journal": "Phys Ther",
+    "year": 2025,
+    "types": ["Systematic Review"],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39791243/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "국제 목 통증 지침들은 도수 가동술·조작과 혈관 합병증 선별을 어떻게 권고하는가?",
+      "design": "임상진료지침 19개 체계적 고찰 (고품질 5개)",
+      "findings": "국제 지침들은 목 통증 치료에 가동술과 도수조작을 일관되게 권고했다. 향후 지침에 혈관 합병증 선별 도구를 포함할 것을 제안.",
+      "level": "지침의 체계적 고찰",
+      "clinical": "경추 도수치료 전 혈관 위험 선별 절차를 갖춘다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
+    "pmid": "29952880",
+    "region": "lowback",
+    "title": "Effectiveness of Kinesio Taping in Patients With Chronic Nonspecific Low Back Pain: A Systematic Review With Meta-analysis",
+    "authors": "Luz Júnior MA, et al.",
+    "journal": "Spine",
+    "year": 2019,
+    "types": ["Systematic Review", "Meta-Analysis"],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29952880/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "키네지오 테이핑은 만성 비특이적 요통에 효과가 있는가?",
+      "design": "RCT 11편(743명) 체계적 문헌고찰·메타분석",
+      "findings": "테이핑은 대부분의 결과 지표에서 다른 중재보다 낫지 않았다.",
+      "level": "근거의 질 매우 낮음~중간",
+      "clinical": "테이핑을 단독 치료로 쓰지 않는다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
+    "pmid": "41874378",
+    "region": "lowback",
+    "title": "Effectiveness of kinesio tape in people with low back pain. A systematic review with meta-analysis",
+    "authors": "[저자 확인 필요]",
+    "journal": "Eur J Phys Rehabil Med",
+    "year": 2026,
+    "types": ["Systematic Review", "Meta-Analysis"],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41874378/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "요통 유형에 따라 키네지오 테이핑의 효과가 다른가?",
+      "design": "체계적 문헌고찰·메타분석 (2025년 1월까지 검색)",
+      "findings": "급성 요통에서 무처치 대비 VAS 1.61cm 감소, 임신 중 요통에서 위약 대비 최대 3.01cm 감소. 방사통이 있는 요통에서는 위약보다 낫지 않았다.",
+      "level": "메타분석",
+      "clinical": "대상(급성·임신·방사통)에 따라 기대 효과를 다르게 설명한다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
+    "pmid": "32597199",
+    "region": "knee",
+    "title": "[원제 확인 필요] 무릎 골관절염: 물리치료 + 키네지오 테이핑 vs 물리치료 단독 메타분석",
+    "authors": "[저자 확인 필요]",
+    "journal": "[저널 확인 필요]",
+    "year": 2020,
+    "types": ["Meta-Analysis"],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32597199/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "무릎 골관절염에서 물리치료에 테이핑을 더하면 추가 효과가 있는가?",
+      "design": "체계적 문헌고찰·메타분석",
+      "findings": "물리치료 + 테이핑이 물리치료 단독보다 통증 감소와 기능 개선이 컸고, 추가 효과는 최소 6주 지속.",
+      "level": "메타분석",
+      "clinical": "테이핑은 운동·물리치료의 보조로 쓴다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
+    "pmid": "25595290",
+    "region": "general",
+    "title": "Kinesio taping in musculoskeletal pain and disability that lasts for more than 4 weeks: is it time to peel off the tape and throw it out with the sweat?",
+    "authors": "Lim ECW, Tay MGX",
+    "journal": "Br J Sports Med",
+    "year": 2015,
+    "types": ["Systematic Review", "Meta-Analysis"],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25595290/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "4주 넘은 만성 근골격계 통증에 키네지오 테이핑이 효과가 있는가?",
+      "design": "체계적 문헌고찰·메타분석",
+      "findings": "최소 처치 대비 통증은 더 줄었으나(SMD −0.36), 기능장애는 유의한 차이가 없었다. 다른 치료법과 비교하면 통증·기능장애 모두 차이가 없었다.",
+      "level": "메타분석",
+      "clinical": "‘아무것도 안 하는 것보다 조금 낫다’ 수준으로 설명한다.",
+      "reviewer": "[검토자]"
+    }
+  }
+]
