@@ -13,6 +13,15 @@
    "29952880",
    "41874378",
    "32597199"
+  ],
+  "images": [
+   "cards/01/01.jpg",
+   "cards/01/02.jpg",
+   "cards/01/03.jpg",
+   "cards/01/04.jpg",
+   "cards/01/05.jpg",
+   "cards/01/06.jpg",
+   "cards/01/07.jpg"
   ]
  },
  {
@@ -29,6 +38,15 @@
    "jospt-neck-2017",
    "30107937",
    "39791243"
+  ],
+  "images": [
+   "cards/02/01.jpg",
+   "cards/02/02.jpg",
+   "cards/02/03.jpg",
+   "cards/02/04.jpg",
+   "cards/02/05.jpg",
+   "cards/02/06.jpg",
+   "cards/02/07.jpg"
   ]
  },
  {
@@ -44,6 +62,15 @@
    "apta-bcrl-2020",
    "apta-uql-dx-2017",
    "isl-2023"
+  ],
+  "images": [
+   "cards/03/01.jpg",
+   "cards/03/02.jpg",
+   "cards/03/03.jpg",
+   "cards/03/04.jpg",
+   "cards/03/05.jpg",
+   "cards/03/06.jpg",
+   "cards/03/07.jpg"
   ]
  }
 ]
