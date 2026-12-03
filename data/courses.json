@@ -1,0 +1,26 @@
+[
+  {
+    "id": "kira-taping",
+    "org": "대한통합재활협회",
+    "title": "근골격계기능운동전문가 (테이핑) 과정",
+    "regions": ["general", "knee", "ankle", "shoulder"],
+    "target": "물리치료사, 물리치료학과 재학생",
+    "time": "2일, 약 16시간",
+    "schedule": "[교육 일정]",
+    "place": "[교육 장소]",
+    "desc": "이론 · 근육별 탄력 테이핑 · 증상별 테이핑 · 하지 비탄력 테이핑",
+    "url": ""
+  },
+  {
+    "id": "kaompt-gwangju",
+    "org": "대한정형도수물리치료학회(KAOMPT) 광주지회",
+    "title": "정형도수물리치료 연수 교육",
+    "regions": ["neck", "lowback", "shoulder", "hip", "knee", "ankle"],
+    "target": "물리치료사",
+    "time": "[교육 시간]",
+    "schedule": "[연간 연수 일정]",
+    "place": "[교육 장소]",
+    "desc": "[교육 내용]",
+    "url": ""
+  }
+]
