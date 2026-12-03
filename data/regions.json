@@ -36,6 +36,12 @@
     "query": "(\"ankle sprain\"[tiab] OR \"ankle instability\"[tiab] OR \"achilles\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"plantar heel pain\"[tiab])"
   },
   {
+    "id": "lymph",
+    "name": "림프부종",
+    "en": "Lymphedema",
+    "query": "(lymphedema[tiab] OR lymphoedema[tiab] OR \"lymphatic drainage\"[tiab] OR \"decongestive therapy\"[tiab])"
+  },
+  {
     "id": "general",
     "name": "여러 부위",
     "en": "Multiple regions",
