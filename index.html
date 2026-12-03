@@ -84,6 +84,12 @@
   footer { background: var(--navy); color: #C9D6DF; font-size: 14px; padding: 28px 0; }
   footer p { margin: 4px 0; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .strip { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 12px 0 4px; padding-bottom: 6px; }
+  .strip button { flex: 0 0 auto; border: 0; padding: 0; background: none; border-radius: 10px; cursor: zoom-in; scroll-snap-align: start; }
+  .strip img { display: block; width: 112px; height: 140px; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); }
+  .sheet.view { max-width: 560px; padding: 16px; }
+  .sheet.view img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  .vbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 12px; }
   .overlay { position: fixed; inset: 0; background: rgba(15, 42, 61, .55); display: none; align-items: flex-start; justify-content: center; padding: 24px 12px; overflow-y: auto; z-index: 20; }
   .overlay.open { display: flex; }
   .sheet { background: #fff; color: var(--navy); max-width: 760px; width: 100%; border-radius: 18px; padding: 30px; }
@@ -300,13 +306,14 @@ function bind() {
   $('status').addEventListener('change', (e) => { state.status = e.target.value; render(); });
   document.body.addEventListener('click', (e) => {
     const c = e.target.closest('[data-copy]'); if (c) { copyLink(c.dataset.copy); return; }
+    const v = e.target.closest('[data-view]'); if (v) { const [n, i] = v.dataset.view.split(':').map(Number); openViewer(n, i); return; }
     const o = e.target.closest('[data-onepage]'); if (o) { openSheet(o.dataset.onepage); return; }
     const g = e.target.closest('[data-goto]'); if (g) { e.preventDefault(); goTo(g.dataset.goto); return; }
     const w = e.target.closest('[data-week]');
     if (w) { state.region = w.dataset.week; state.tab = 'papers'; state.status = 'new'; $('status').value = 'new'; renderChips(); renderTabs(); render(); document.querySelector('nav.regions').scrollIntoView({ behavior: 'smooth' }); }
   });
-  $('overlay').addEventListener('click', (e) => { if (e.target.id === 'overlay' || e.target.closest('[data-close]')) closeSheet(); if (e.target.closest('[data-print]')) { try { window.print(); } catch (err) {} } });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSheet(); });
+  $('overlay').addEventListener('click', (e) => { const st = e.target.closest('[data-step]'); if (st) { stepViewer(Number(st.dataset.step)); return; } if (e.target.id === 'overlay' || e.target.closest('[data-close]')) closeSheet(); if (e.target.closest('[data-print]')) { try { window.print(); } catch (err) {} } });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSheet(); if (viewer && $('overlay').classList.contains('open')) { if (e.key === 'ArrowRight') stepViewer(1); if (e.key === 'ArrowLeft') stepViewer(-1); } });
   window.addEventListener('hashchange', () => { readHash(); renderChips(); renderTabs(); render(); });
 }
 
@@ -391,15 +398,17 @@ function paperCard(p) {
 
 function seriesCard(s) {
   const key = 's-' + s.no;
+  const imgs = Array.isArray(s.images) ? s.images.filter((x) => /^cards\/[\w\/.-]+\.(jpg|png|webp)$/.test(x)) : [];
   return `<article class="card${state.focus === key ? ' hit' : ''}" id="${esc(key)}">
     <div style="display:flex;gap:18px;align-items:flex-start">
       <div class="no">#${String(s.no).padStart(2, '0')}</div>
       <div style="flex:1">
-        <div class="badges"><span class="badge region">${esc(regionName(s.region))}</span><span class="badge">${esc(s.series)}</span><span class="badge ${s.url ? 'done' : 'pending'}">${esc(s.url ? '게시됨' : s.status || '준비 중')}</span></div>
+        <div class="badges"><span class="badge region">${esc(regionName(s.region))}</span><span class="badge">${esc(s.series)}</span><span class="badge ${s.url || imgs.length ? 'done' : 'pending'}">${esc(s.url || imgs.length ? '게시됨' : s.status || '준비 중')}</span></div>
         <h3>${esc(s.title)}</h3>
         <p style="margin:0;font-size:15px">${esc(s.summary)}</p>
         <div class="refs"><span class="meta">근거:</span>${refLinks(s.refs)}</div>
-        <div class="links">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">카드뉴스 보기 ↗</a>` : '<span class="meta">게시 후 링크가 추가됩니다</span>'}<span class="meta">${esc(s.date || '')}</span><button type="button" class="linkbtn" data-copy="${esc(key)}">링크 복사</button></div>
+        ${imgs.length ? `<div class="strip">${imgs.map((src, i) => `<button type="button" data-view="${s.no}:${i}" aria-label="${i + 1}번째 카드 크게 보기"><img src="${esc(src)}" alt="${esc(s.title)} ${i + 1}/${imgs.length}" loading="lazy"></button>`).join('')}</div>` : ''}
+        <div class="links">${imgs.length ? `<button type="button" class="linkbtn" data-view="${s.no}:0">카드뉴스 보기 (${imgs.length}장)</button>` : ''}${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">원본 게시물 ↗</a>` : (imgs.length ? '' : '<span class="meta">게시 후 링크가 추가됩니다</span>')}<span class="meta">${esc(s.date || '')}</span><button type="button" class="linkbtn" data-copy="${esc(key)}">링크 복사</button></div>
       </div>
     </div>
   </article>`;
@@ -469,6 +478,7 @@ function openSheet(id) {
   const g = D.guidelines.find((x) => x.id === id); if (!g) return;
   const strong = [];
   (g.groups || []).forEach((grp) => (grp.recs || []).forEach((r) => { if (/^(A|B|권고)$/.test(r.grade)) strong.push({ grp: grp.name, ...r }); }));
+  $('sheet').className = 'sheet';
   $('sheet').innerHTML = `
     <p class="eyebrow" style="color:#B8432A">가이드라인 한 장 요약 · ${esc(regionName(g.region))}</p>
     <h2 id="sheet-title">${esc(g.title)}</h2>
@@ -482,7 +492,25 @@ function openSheet(id) {
   $('overlay').classList.add('open');
   $('sheet').querySelector('[data-close]').focus();
 }
-function closeSheet() { $('overlay').classList.remove('open'); }
+let viewer = null;
+function openViewer(no, i) {
+  const s = D.series.find((x) => x.no === no); if (!s || !Array.isArray(s.images) || !s.images.length) return;
+  viewer = { s, i: Math.max(0, Math.min(i, s.images.length - 1)) };
+  drawViewer();
+  $('overlay').classList.add('open');
+  $('sheet').querySelector('[data-close]').focus();
+}
+function stepViewer(d) { if (!viewer) return; const n = viewer.s.images.length; viewer.i = (viewer.i + d + n) % n; drawViewer(); }
+function drawViewer() {
+  const { s, i } = viewer, n = s.images.length;
+  $('sheet').className = 'sheet view';
+  $('sheet').innerHTML = `
+    <h2 id="sheet-title" style="font-size:18px;margin:0 0 10px">#${String(s.no).padStart(2, '0')} ${esc(s.title)}</h2>
+    <img src="${esc(s.images[i])}" alt="${esc(s.title)} ${i + 1}/${n}">
+    <div class="vbar"><button type="button" class="btn ghost" data-step="-1" aria-label="이전 카드">← 이전</button><span class="meta">${i + 1} / ${n}</span><button type="button" class="btn ghost" data-step="1" aria-label="다음 카드">다음 →</button></div>
+    <div class="actions"><a class="btn ghost" href="${esc(s.images[i])}" download>이 카드 저장</a><button type="button" class="btn" data-close>닫기</button></div>`;
+}
+function closeSheet() { $('overlay').classList.remove('open'); $('sheet').className = 'sheet'; viewer = null; }
 
 init();
 }
