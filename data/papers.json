@@ -1,22 +1,34 @@
 [
   {
-    "pmid": "31773477",
+    "pmid": "43031524",
     "region": "neck",
-    "title": "The Relationship Between Forward Head Posture and Neck Pain: a Systematic Review and Meta-Analysis",
-    "authors": "Mahmoud NF, et al.",
-    "journal": "Curr Rev Musculoskelet Med",
-    "year": 2019,
-    "types": ["Systematic Review", "Meta-Analysis"],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/31773477/",
+    "title": "Occipital Nerve Stimulation in Headache Management: An Umbrella Review of Efficacy and Safety.",
+    "authors": "Tungushpayev M, Viderman D",
+    "journal": "Pain Pract",
+    "year": 2027,
+    "types": [
+      "Systematic Review",
+      "Review"
+    ],
+    "doi": "10.1111/papr.70227",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43031524/",
     "added": "2026-12-03",
-    "summary": {
-      "question": "전방머리자세(거북목)와 목 통증은 관련이 있는가?",
-      "design": "단면 연구 15편 메타분석",
-      "findings": "목 통증이 있는 성인은 통증 없는 성인보다 거북목이 더 심했다(평균 차이 4.84). 성인에서 머리척추각(CVA)은 통증 강도와 r = −0.55, 기능장애와 r = −0.42의 상관. 청소년에서는 유의한 차이가 없었다.",
-      "level": "단면 연구의 메타분석 (인과 판단 불가)",
-      "clinical": "거북목은 통증의 원인이라기보다 평가의 단서로 본다. 나이가 중요한 교란 변수였다.",
-      "reviewer": "[검토자]"
-    }
+    "summary": null
+  },
+  {
+    "pmid": "42985783",
+    "region": "shoulder",
+    "title": "Effectiveness of a Structured Post-Platelet Rich Plasma Rehabilitation Approach on Pain and Function in Subacromial Pain Syndrome: A Randomized Controlled Trial.",
+    "authors": "Karakaya P, Varhan B, Cagliyan Erdogan H",
+    "journal": "Physiother Res Int",
+    "year": 2027,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1002/pri.70378",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42985783/",
+    "added": "2026-12-03",
+    "summary": null
   },
   {
     "pmid": "",
@@ -25,7 +37,10 @@
     "authors": "Xing Y, Wang R, Zhao X, Xu A",
     "journal": "J Pain Res",
     "year": 2026,
-    "types": ["Systematic Review", "Meta-Analysis"],
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
     "url": "https://www.dovepress.com/therapeutic-exercise-for-forward-head-posture-in-neck-pain-patients-a--peer-reviewed-fulltext-article-JPR",
     "added": "2026-12-03",
     "summary": {
@@ -38,89 +53,16 @@
     }
   },
   {
-    "pmid": "30107937",
-    "region": "neck",
-    "title": "Effectiveness of Therapeutic Exercise on Forward Head Posture: A Systematic Review and Meta-analysis",
-    "authors": "Sheikhhoseini R, et al.",
-    "journal": "J Manipulative Physiol Ther",
-    "year": 2018,
-    "types": ["Systematic Review", "Meta-Analysis"],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/30107937/",
-    "added": "2026-12-03",
-    "summary": {
-      "question": "교정 운동은 전방머리자세의 자세 변수와 통증을 바꾸는가?",
-      "design": "체계적 문헌고찰 및 메타분석 (CVA, 머리각, 통증 강도)",
-      "findings": "거북목과 근골격계 통증의 관계, 그리고 운동 후 두 가지가 함께 좋아지는 기전은 아직 밝혀지지 않았다고 결론.",
-      "level": "메타분석",
-      "clinical": "자세 각도 개선을 곧 통증 개선으로 설명하지 않는다.",
-      "reviewer": "[검토자]"
-    }
-  },
-  {
-    "pmid": "37830641",
-    "region": "neck",
-    "title": "Treatment of Chronic Neck Pain in Patients with Forward Head Posture: A Systematic Narrative Review",
-    "authors": "[저자 확인 필요]",
-    "journal": "Healthcare (Basel)",
-    "year": 2023,
-    "types": ["Review"],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/37830641/",
-    "added": "2026-12-03",
-    "summary": {
-      "question": "거북목이 있는 만성 목 통증 환자에게 어떤 치료가 효과적인가?",
-      "design": "체계적 서술 문헌고찰, 16편 (운동 11편, 도수치료 5편)",
-      "findings": "자세 교정 운동과 도수치료 프로그램 모두 통증과 기능장애를 개선했다.",
-      "level": "서술적 문헌고찰 (메타분석 아님)",
-      "clinical": "운동과 도수치료를 함께 고려한다.",
-      "reviewer": "[검토자]"
-    }
-  },
-  {
-    "pmid": "39791243",
-    "region": "neck",
-    "title": "Recommendations for Mobilization and Manipulation Treatment and Screening for Vascular Complications in Clinical Practice Guidelines for Neck Pain: A Systematic Review",
-    "authors": "Peters R, et al.",
-    "journal": "Phys Ther",
-    "year": 2025,
-    "types": ["Systematic Review"],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/39791243/",
-    "added": "2026-12-03",
-    "summary": {
-      "question": "국제 목 통증 지침들은 도수 가동술·조작과 혈관 합병증 선별을 어떻게 권고하는가?",
-      "design": "임상진료지침 19개 체계적 고찰 (고품질 5개)",
-      "findings": "국제 지침들은 목 통증 치료에 가동술과 도수조작을 일관되게 권고했다. 향후 지침에 혈관 합병증 선별 도구를 포함할 것을 제안.",
-      "level": "지침의 체계적 고찰",
-      "clinical": "경추 도수치료 전 혈관 위험 선별 절차를 갖춘다.",
-      "reviewer": "[검토자]"
-    }
-  },
-  {
-    "pmid": "29952880",
-    "region": "lowback",
-    "title": "Effectiveness of Kinesio Taping in Patients With Chronic Nonspecific Low Back Pain: A Systematic Review With Meta-analysis",
-    "authors": "Luz Júnior MA, et al.",
-    "journal": "Spine",
-    "year": 2019,
-    "types": ["Systematic Review", "Meta-Analysis"],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/29952880/",
-    "added": "2026-12-03",
-    "summary": {
-      "question": "키네지오 테이핑은 만성 비특이적 요통에 효과가 있는가?",
-      "design": "RCT 11편(743명) 체계적 문헌고찰·메타분석",
-      "findings": "테이핑은 대부분의 결과 지표에서 다른 중재보다 낫지 않았다.",
-      "level": "근거의 질 매우 낮음~중간",
-      "clinical": "테이핑을 단독 치료로 쓰지 않는다.",
-      "reviewer": "[검토자]"
-    }
-  },
-  {
     "pmid": "41874378",
     "region": "lowback",
     "title": "Effectiveness of kinesio tape in people with low back pain. A systematic review with meta-analysis",
     "authors": "[저자 확인 필요]",
     "journal": "Eur J Phys Rehabil Med",
     "year": 2026,
-    "types": ["Systematic Review", "Meta-Analysis"],
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/41874378/",
     "added": "2026-12-03",
     "summary": {
@@ -133,13 +75,870 @@
     }
   },
   {
+    "pmid": "43099222",
+    "region": "neck",
+    "title": "Effects of different doses of high-power laser therapy combined with conventional physiotherapy in patients with nonspecific neck pain: A randomized controlled trial.",
+    "authors": "Araby YA, Mahfouz MM, Mabrouk OM",
+    "journal": "Lasers Med Sci",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1007/s10103-026-05067-0",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43099222/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43101633",
+    "region": "neck",
+    "title": "Effects of exercise interventions on upper crossed syndrome-related postural abnormalities in students: a systematic review and meta-analysis.",
+    "authors": "Gu J, et al.",
+    "journal": "Front Public Health",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "doi": "10.3389/fpubh.2026.1986429",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101633/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43016057",
+    "region": "neck",
+    "title": "Effectiveness of neck stabilization exercises versus neck and scapular exercises on fear-avoidance beliefs in people with non-specific neck pain.",
+    "authors": "Olofin OD, Olashore AA, Adedeji Olasore HS",
+    "journal": "J Int Med Res",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1177/03000605261489364",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43016057/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43012774",
+    "region": "neck",
+    "title": "Effects of cervical stability exercises using proprioceptive neuromuscular facilitation on physical function and activity in patients with neck pain and forward head posture: A randomized controlled trial.",
+    "authors": "Kim BR",
+    "journal": "Medicine (Baltimore)",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1097/MD.0000000000051431",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43012774/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "42991217",
+    "region": "neck",
+    "title": "The effectiveness of virtual reality-based rehabilitation in patients with neck pain: a systematic review and meta-analysis with trial sequential analysis of randomized controlled trials.",
+    "authors": "Jike A, et al.",
+    "journal": "Front Public Health",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "doi": "10.3389/fpubh.2026.1933999",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42991217/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43069214",
+    "region": "neck",
+    "title": "Comparison of joint mobilization vs. strengthening exercises for improving cervical proprioception in individuals with nonspecific neck pain: a randomized clinical trial.",
+    "authors": "Alharthi FF, et al.",
+    "journal": "Trials",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1186/s13063-026-09964-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43069214/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43053043",
+    "region": "neck",
+    "title": "Effectiveness of a multimodal rehabilitation program incorporating manual therapy, electrically stimulated auricular needling, and stabilization exercises in individuals with cervicogenic headache and temporomandibular disorders: a randomized controlled trial.",
+    "authors": "Patra RC, Yashudas A, Hazari A",
+    "journal": "Head Face Med",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1186/s13005-026-00652-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43053043/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43114888",
+    "region": "neck",
+    "title": "Efficacy of Combining Capacitive-Resistive Electric Transfer Therapy With Therapeutic Exercise for Chronic Nonspecific Neck Pain: A Randomized Controlled Trial.",
+    "authors": "Shu X, et al.",
+    "journal": "Pain Res Manag",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1155/prm/9456459",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114888/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "42976660",
+    "region": "shoulder",
+    "title": "Does scapular muscle training program preoperatively improve the functional outcomes and decrease coracoid pain?: A randomized controlled trial.",
+    "authors": "Kongklam A, et al.",
+    "journal": "J ISAKOS",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1016/j.jisako.2026.101235",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42976660/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43064839",
+    "region": "shoulder",
+    "title": "Efficacy of laser therapy for subacromial impingement syndrome: a network meta-analysis of randomized controlled trials.",
+    "authors": "Wang Y, Zhao M",
+    "journal": "Lasers Med Sci",
+    "year": 2026,
+    "types": [
+      "Review"
+    ],
+    "doi": "10.1007/s10103-026-05105-x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43064839/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43091421",
+    "region": "shoulder",
+    "title": "Surgical Repair Strategies for Full-Thickness Supraspinatus Tears: A Systematic Review and Meta-Analysis.",
+    "authors": "Enescu G, et al.",
+    "journal": "Med Sci (Basel)",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis",
+      "Review"
+    ],
+    "doi": "10.3390/medsci14070783",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43091421/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43094668",
+    "region": "shoulder",
+    "title": "Effects of Tai Chi exercise on rehabilitation outcomes in breast cancer survivors: a systematic review and subgroup analysis.",
+    "authors": "Xu C, Cui H, Hao T",
+    "journal": "Front Oncol",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.3389/fonc.2026.1955443",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43094668/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "42982479",
+    "region": "shoulder",
+    "title": "Interventions for adhesive capsulitis: systematic review and network meta-analysis of randomised controlled trials.",
+    "authors": "Meng J, et al.",
+    "journal": "BMJ",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.1136/bmj-2026-101057",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42982479/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43098973",
+    "region": "shoulder",
+    "title": "Efficacy and safety of extracorporeal shockwave therapy for frozen shoulder: A systematic review and meta-analysis.",
+    "authors": "Yue B, et al.",
+    "journal": "J Int Med Res",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis",
+      "Review"
+    ],
+    "doi": "10.1177/03000605261505306",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098973/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43091336",
+    "region": "shoulder",
+    "title": "Shoulder-Focused Exercise for External-Rotator Capacity and Rotator-Cuff Strength Balance in Overhead Athletes: A Systematic Review and Meta-Analysis.",
+    "authors": "Ismaily HA, et al.",
+    "journal": "Med Sci (Basel)",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis",
+      "Review"
+    ],
+    "doi": "10.3390/medsci14070696",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43091336/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43114560",
+    "region": "shoulder",
+    "title": "WALANT technique versus general anesthesia in frozen shoulder manipulation: a prospective randomized controlled trial.",
+    "authors": "Kurtulus T, et al.",
+    "journal": "J Orthop Surg Res",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1186/s13018-026-07169-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114560/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43004199",
+    "region": "shoulder",
+    "title": "The efficacy of suprascapular nerve radiofrequency and intra-articular steroıd injectıon in frozen shoulder treatment: randomızed controlled trial.",
+    "authors": "Ali̇yev D, Aşik İ",
+    "journal": "BMC Anesthesiol",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1186/s12871-026-04162-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43004199/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "42983341",
+    "region": "shoulder",
+    "title": "Virtual reality-assisted rehabilitation after arthroscopic rotator cuff repair for small-to-medium supraspinatus tears: a prospective assessor-blinded randomized controlled trial.",
+    "authors": "Wu SY, et al.",
+    "journal": "BMC Musculoskelet Disord",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1186/s12891-026-10326-w",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42983341/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43059203",
+    "region": "shoulder",
+    "title": "Trigger Point-Focused Interventions: Combined Deep Transverse Friction Massage and Ischemic Compression Versus Acupuncture for Upper Trapezius Myofascial Pain: A Randomized Controlled Trial.",
+    "authors": "Buttagat V, et al.",
+    "journal": "ScientificWorldJournal",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1155/tswj/1824689",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43059203/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43122944",
+    "region": "lowback",
+    "title": "Effects of Traditional Chinese Acupoint Massage Combined with Tailored Tai Chi on Low Back Pain in Patients with Lumbar Disc Herniation: A Randomized Controlled Trial.",
+    "authors": "Zhang S, et al.",
+    "journal": "Complement Med Res",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1159/000553337",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122944/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43127949",
+    "region": "lowback",
+    "title": "Effects of Blood Flow Restriction Training on Core Musculature: A Systematic Review and Meta-Analysis.",
+    "authors": "Sharma K, Sehgal CA, Kumar S",
+    "journal": "Musculoskeletal Care",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis",
+      "Review"
+    ],
+    "doi": "10.1002/msc.70315",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127949/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43038481",
+    "region": "lowback",
+    "title": "Isolated Aerobic Exercise in Conservatively Managed Lumbar Disc Herniation: A Structured Narrative Review of a Sparse Evidence Base.",
+    "authors": "Arslan S, Atasavun Uysal S, Düger T",
+    "journal": "Musculoskeletal Care",
+    "year": 2026,
+    "types": [
+      "Review",
+      "Systematic Review"
+    ],
+    "doi": "10.1002/msc.70308",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43038481/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43106617",
+    "region": "lowback",
+    "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties.",
+    "authors": "Öststorm L, et al.",
+    "journal": "BMC Musculoskelet Disord",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "doi": "10.1186/s12891-026-10803-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106617/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43101084",
+    "region": "lowback",
+    "title": "Effects of aerobic, resistance, and combined exercise on postmenopausal women with osteopenia or osteoporosis: a systematic review and network meta-analysis.",
+    "authors": "Hao X, et al.",
+    "journal": "Front Public Health",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.3389/fpubh.2026.1948094",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101084/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43039832",
+    "region": "lowback",
+    "title": "[Musculoskeletal ultrasound-guided electrothermal acupuncture for lumbar facet joint pain: a randomized controlled trial].",
+    "authors": "Li Z, et al.",
+    "journal": "Zhongguo Zhen Jiu",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.13703/j.0255-2930.20260305-k0003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43039832/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43091498",
+    "region": "lowback",
+    "title": "Quadriceps Femoris Versus Lumbar Paraspinal Soft Tissue Mobilization in Patients with Low Back Pain Associated with Lumbar Disc Herniation: A Randomized Controlled Trial.",
+    "authors": "Woo K, Lee H",
+    "journal": "Medicina (Kaunas)",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.3390/medicina62112101",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43091498/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43096779",
+    "region": "lowback",
+    "title": "Effects of Mechanical Diagnosis and Therapy and Related Interventions for Low Back Pain According to Reported Therapist Training Status: A Systematic Review and Meta-Analysis.",
+    "authors": "ElMeligie MM, et al.",
+    "journal": "Biomed Res Int",
+    "year": 2026,
+    "types": [
+      "Meta-Analysis",
+      "Systematic Review"
+    ],
+    "doi": "10.1155/bmri/4067057",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43096779/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43094170",
+    "region": "lowback",
+    "title": "Effects of Rehabilitation Interventions on Low Back Pain in People With Lower Limb Amputation: A Systematic Review.",
+    "authors": "Arribart K, et al.",
+    "journal": "Pain Res Manag",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Review"
+    ],
+    "doi": "10.1155/prm/7319721",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43094170/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43114955",
+    "region": "hip",
+    "title": "Female-Specific Clinical Risk Factors Associated With Hip Osteoarthritis: A Systematic Review.",
+    "authors": "Wright AA, et al.",
+    "journal": "J Orthop Sports Phys Ther",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Review"
+    ],
+    "doi": "10.2519/jospt.2026.14400",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114955/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "42988892",
+    "region": "hip",
+    "title": "Avascular necrosis of the femur following COVID-19: an updated systematic review.",
+    "authors": "Azadvari M, et al.",
+    "journal": "Arch Orthop Trauma Surg",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.1007/s00402-026-06545-4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42988892/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43014013",
+    "region": "hip",
+    "title": "Dose-response relationship between training volume and outcomes for hip osteoarthritis: Exploratory study from The Hip Booster Trial.",
+    "authors": "Larsen AG, et al.",
+    "journal": "Musculoskelet Sci Pract",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1016/j.msksp.2026.103685",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43014013/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43038108",
+    "region": "hip",
+    "title": "Treatment of femoral neck nonunion in the young adult patient: a systematic review and narrative synthesis.",
+    "authors": "Giordano V, et al.",
+    "journal": "Br Med Bull",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.1093/bmb/ldag048",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43038108/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "42977959",
+    "region": "hip",
+    "title": "Efficacy of real-time feedback exercise therapy in patients following total hip arthroplasty: a pilot cluster-randomized controlled trial.",
+    "authors": "Widhalm K, et al.",
+    "journal": "BMC Musculoskelet Disord",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1186/s12891-026-10321-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42977959/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43040888",
+    "region": "hip",
+    "title": "Efficacy of Corticosteroid Injections for Greater Trochanteric Pain Syndrome: A Systematic Review and Implications for Multimodal Management.",
+    "authors": "Rossignol-Aveline A, et al.",
+    "journal": "Pain Res Manag",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Review"
+    ],
+    "doi": "10.1155/prm/7141807",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43040888/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43122942",
+    "region": "knee",
+    "title": "Effect of Electroacupuncture Combined with Dexmedetomidine on Postoperative Cognitive Dysfunction in Hip and Knee Arthroplasty Patients.",
+    "authors": "Xu M, et al.",
+    "journal": "Complement Med Res",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1159/cmr/acfag001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122942/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43114992",
+    "region": "knee",
+    "title": "Adding Blood Flow Restriction to Strengthening Exercises in Management of Patellofemoral Pain Syndrome.",
+    "authors": "Hewidy AM, et al.",
+    "journal": "J Musculoskelet Neuronal Interact",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.22540/JMNI-26-598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114992/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43114953",
+    "region": "knee",
+    "title": "Movement Pattern Biofeedback Training Improves Short- and Long-term Limb Loading Mechanics During Step Descent After Total Knee Arthroplasty: Secondary Analysis of a Randomized Controlled Trial.",
+    "authors": "Thomsen-Freitas PB, et al.",
+    "journal": "J Orthop Sports Phys Ther",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.2519/jospt.2026.14274",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114953/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43102359",
+    "region": "knee",
+    "title": "Efficacy of Physical Activity Interventions in Athletic Rehabilitation for Musculoskeletal Injuries: A Systematic Review.",
+    "authors": "Haoge S, Shaber A",
+    "journal": "J Vis Exp",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.3791/70776",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43102359/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43092815",
+    "region": "knee",
+    "title": "Intermittent Local Muscle Vibration Produces Smaller Knee Joint Position Sense Errors than Continuous Vibration: A Randomized Crossover Study in Knee Osteoarthritis.",
+    "authors": "Hou YR, et al.",
+    "journal": "Sensors (Basel)",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.3390/s26227338",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43092815/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43035607",
+    "region": "knee",
+    "title": "Five-year outcomes after brace-free versus brace-based rehabilitation following isolated anterior cruciate ligament reconstruction with hamstring tendon autograft: long-term follow-up of a randomized controlled trial.",
+    "authors": "Schoepp C, et al.",
+    "journal": "Arch Orthop Trauma Surg",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1007/s00402-026-06555-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43035607/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43092902",
+    "region": "knee",
+    "title": "A 12-Week Multi-Ingredient Joint Health Supplement Alleviates Activity-Related Knee Discomfort and Improves Pain-Limited Load Tolerance in Endurance-Trained Adults: A Pilot Randomized, Double-Blind, Placebo-Controlled Trial.",
+    "authors": "Gu W, et al.",
+    "journal": "Nutrients",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.3390/nu18223785",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43092902/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43105214",
+    "region": "knee",
+    "title": "Non-knee-focused vs. knee-focused exercise for patellofemoral pain: a systematic review and meta-analysis.",
+    "authors": "Zhu Y, et al.",
+    "journal": "Front Med (Lausanne)",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.3389/fmed.2026.1954976",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105214/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43024366",
+    "region": "knee",
+    "title": "Effectiveness of Digital Health Interventions on Rehabilitation Outcomes in Patients After Total Knee Arthroplasty: Systematic Review and Network Meta-Analysis.",
+    "authors": "Zhang W, et al.",
+    "journal": "J Med Internet Res",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Review"
+    ],
+    "doi": "10.2196/101277",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43024366/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43094601",
+    "region": "knee",
+    "title": "Sex differences in psychological readiness returning to sport after anterior cruciate ligament reconstruction: a systematic review and meta-analysis.",
+    "authors": "Wan Y, et al.",
+    "journal": "Front Psychol",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.3389/fpsyg.2026.1964381",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43094601/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43032781",
+    "region": "knee",
+    "title": "Network meta-analysis of the efficacy of different exercise therapies in patients with knee osteoarthritis.",
+    "authors": "Diao K, et al.",
+    "journal": "PeerJ",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.7717/peerj.21900",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43032781/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43009638",
+    "region": "knee",
+    "title": "Interval Between Injury and Surgery Influences Knee Biomechanics During Walking in Anterior Cruciate Ligament Reconstructed Patients: A Systematic Review with Meta-analysis.",
+    "authors": "Esmaeili A, et al.",
+    "journal": "Sports Med",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.1007/s40279-026-02575-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43009638/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43060446",
+    "region": "knee",
+    "title": "Effects of aquatic exercise on pain, physical function, walking ability, and balance in older adults with knee osteoarthritis: a systematic review and meta-analysis.",
+    "authors": "Ding P, Zhang H, Zhang Y",
+    "journal": "Front Physiol",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.3389/fphys.2026.1970396",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43060446/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43023542",
+    "region": "knee",
+    "title": "Effectiveness of a Program for Pain Intensity and Knee Osteoarthritis Reduction Among Elderly Individuals in Thailand: A Randomized Controlled Trial Study.",
+    "authors": "Pusuwan P, et al.",
+    "journal": "Immun Inflamm Dis",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1002/iid3.70604",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43023542/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "42972238",
+    "region": "knee",
+    "title": "Analgesic efficacy of regional and local analgesic techniques for anterior cruciate ligament reconstruction in adults undergoing general anesthesia: a systematic review and network meta-analysis.",
+    "authors": "Xu L, et al.",
+    "journal": "BMC Anesthesiol",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.1186/s12871-026-04387-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42972238/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43031452",
+    "region": "ankle",
+    "title": "The Effect of Adding a Home-Based Exercise Programme to Corticosteroid Injection for Plantar Fasciitis on Pain and Functional Performance: A Single-Centre, Randomised Clinical Study.",
+    "authors": "Cakir S, Yildiz HI, Aras O",
+    "journal": "Musculoskeletal Care",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1002/msc.70300",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43031452/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43017955",
+    "region": "ankle",
+    "title": "The acute effects of release techniques applied to the plantar flexors of the foot on muscle stiffness, fascicle length, and range of motion.",
+    "authors": "Keskin T, et al.",
+    "journal": "Rev Assoc Med Bras (1992)",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1590/1806-9282.20261122",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43017955/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43027800",
+    "region": "ankle",
+    "title": "Efficacy of Platelet-Rich Plasma in the Treatment of Chronic Plantar Fasciitis Compared with Other Conventional Treatments (Corticosteroids and Shockwave Therapy): A Systematic Review.",
+    "authors": "Ortiz-Romero M, Parra-Aguado E, Gordillo-Fernández LM",
+    "journal": "Int J Mol Sci",
+    "year": 2026,
+    "types": [
+      "Systematic Review",
+      "Review"
+    ],
+    "doi": "10.3390/ijms27219550",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43027800/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "43108098",
+    "region": "ankle",
+    "title": "Tendon morphological and mechanical responses to eccentric and heavy-slow resistance training in Achilles and patellar tendinopathy: a scoping review.",
+    "authors": "Manieu Seguel J, et al.",
+    "journal": "BMC Sports Sci Med Rehabil",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.1186/s13102-026-02023-x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108098/",
+    "added": "2026-12-03",
+    "summary": null
+  },
+  {
+    "pmid": "39791243",
+    "region": "neck",
+    "title": "Recommendations for Mobilization and Manipulation Treatment and Screening for Vascular Complications in Clinical Practice Guidelines for Neck Pain: A Systematic Review",
+    "authors": "Peters R, et al.",
+    "journal": "Phys Ther",
+    "year": 2025,
+    "types": [
+      "Systematic Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39791243/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "국제 목 통증 지침들은 도수 가동술·조작과 혈관 합병증 선별을 어떻게 권고하는가?",
+      "design": "임상진료지침 19개 체계적 고찰 (고품질 5개)",
+      "findings": "국제 지침들은 목 통증 치료에 가동술과 도수조작을 일관되게 권고했다. 향후 지침에 혈관 합병증 선별 도구를 포함할 것을 제안.",
+      "level": "지침의 체계적 고찰",
+      "clinical": "경추 도수치료 전 혈관 위험 선별 절차를 갖춘다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
+    "pmid": "37830641",
+    "region": "neck",
+    "title": "Treatment of Chronic Neck Pain in Patients with Forward Head Posture: A Systematic Narrative Review",
+    "authors": "[저자 확인 필요]",
+    "journal": "Healthcare (Basel)",
+    "year": 2023,
+    "types": [
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37830641/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "거북목이 있는 만성 목 통증 환자에게 어떤 치료가 효과적인가?",
+      "design": "체계적 서술 문헌고찰, 16편 (운동 11편, 도수치료 5편)",
+      "findings": "자세 교정 운동과 도수치료 프로그램 모두 통증과 기능장애를 개선했다.",
+      "level": "서술적 문헌고찰 (메타분석 아님)",
+      "clinical": "운동과 도수치료를 함께 고려한다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
     "pmid": "32597199",
     "region": "knee",
     "title": "[원제 확인 필요] 무릎 골관절염: 물리치료 + 키네지오 테이핑 vs 물리치료 단독 메타분석",
     "authors": "[저자 확인 필요]",
     "journal": "[저널 확인 필요]",
     "year": 2020,
-    "types": ["Meta-Analysis"],
+    "types": [
+      "Meta-Analysis"
+    ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/32597199/",
     "added": "2026-12-03",
     "summary": {
@@ -152,13 +951,82 @@
     }
   },
   {
+    "pmid": "31773477",
+    "region": "neck",
+    "title": "The Relationship Between Forward Head Posture and Neck Pain: a Systematic Review and Meta-Analysis",
+    "authors": "Mahmoud NF, et al.",
+    "journal": "Curr Rev Musculoskelet Med",
+    "year": 2019,
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31773477/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "전방머리자세(거북목)와 목 통증은 관련이 있는가?",
+      "design": "단면 연구 15편 메타분석",
+      "findings": "목 통증이 있는 성인은 통증 없는 성인보다 거북목이 더 심했다(평균 차이 4.84). 성인에서 머리척추각(CVA)은 통증 강도와 r = −0.55, 기능장애와 r = −0.42의 상관. 청소년에서는 유의한 차이가 없었다.",
+      "level": "단면 연구의 메타분석 (인과 판단 불가)",
+      "clinical": "거북목은 통증의 원인이라기보다 평가의 단서로 본다. 나이가 중요한 교란 변수였다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
+    "pmid": "29952880",
+    "region": "lowback",
+    "title": "Effectiveness of Kinesio Taping in Patients With Chronic Nonspecific Low Back Pain: A Systematic Review With Meta-analysis",
+    "authors": "Luz Júnior MA, et al.",
+    "journal": "Spine",
+    "year": 2019,
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29952880/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "키네지오 테이핑은 만성 비특이적 요통에 효과가 있는가?",
+      "design": "RCT 11편(743명) 체계적 문헌고찰·메타분석",
+      "findings": "테이핑은 대부분의 결과 지표에서 다른 중재보다 낫지 않았다.",
+      "level": "근거의 질 매우 낮음~중간",
+      "clinical": "테이핑을 단독 치료로 쓰지 않는다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
+    "pmid": "30107937",
+    "region": "neck",
+    "title": "Effectiveness of Therapeutic Exercise on Forward Head Posture: A Systematic Review and Meta-analysis",
+    "authors": "Sheikhhoseini R, et al.",
+    "journal": "J Manipulative Physiol Ther",
+    "year": 2018,
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30107937/",
+    "added": "2026-12-03",
+    "summary": {
+      "question": "교정 운동은 전방머리자세의 자세 변수와 통증을 바꾸는가?",
+      "design": "체계적 문헌고찰 및 메타분석 (CVA, 머리각, 통증 강도)",
+      "findings": "거북목과 근골격계 통증의 관계, 그리고 운동 후 두 가지가 함께 좋아지는 기전은 아직 밝혀지지 않았다고 결론.",
+      "level": "메타분석",
+      "clinical": "자세 각도 개선을 곧 통증 개선으로 설명하지 않는다.",
+      "reviewer": "[검토자]"
+    }
+  },
+  {
     "pmid": "25595290",
     "region": "general",
     "title": "Kinesio taping in musculoskeletal pain and disability that lasts for more than 4 weeks: is it time to peel off the tape and throw it out with the sweat?",
     "authors": "Lim ECW, Tay MGX",
     "journal": "Br J Sports Med",
     "year": 2015,
-    "types": ["Systematic Review", "Meta-Analysis"],
+    "types": [
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/25595290/",
     "added": "2026-12-03",
     "summary": {
