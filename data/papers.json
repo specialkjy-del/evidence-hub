@@ -1,5 +1,50 @@
 [
   {
+    "pmid": "43129057",
+    "region": "knee",
+    "title": "Effects of cycling-based exercise on KOOS domains in adults with KOA: a systematic review and meta-analysis.",
+    "authors": "Chen YX, et al.",
+    "journal": "Front Sports Act Living",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.3389/fspor.2026.1993431",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129057/",
+    "added": "2026-12-07",
+    "summary": null
+  },
+  {
+    "pmid": "43128404",
+    "region": "knee",
+    "title": "The effects of gamification interventions on non-surgical knee osteoarthritis: a systematic review and meta-analysis.",
+    "authors": "Luo W, et al.",
+    "journal": "Front Physiol",
+    "year": 2026,
+    "types": [
+      "Systematic Review"
+    ],
+    "doi": "10.3389/fphys.2026.1939974",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128404/",
+    "added": "2026-12-07",
+    "summary": null
+  },
+  {
+    "pmid": "43129731",
+    "region": "ankle",
+    "title": "Morphological and Functional Adaptations of the Triceps Surae Complex to Eccentric Quasi-Isometric versus Eccentric Resistance Exercise in Healthy, Regularly Trained Adults: A Randomised Controlled Trial.",
+    "authors": "Križaj L, Kozinc Ž, Šarabon N",
+    "journal": "J Sports Sci Med",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.52082/jssm.2026.960",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129731/",
+    "added": "2026-12-07",
+    "summary": null
+  },
+  {
     "pmid": "43031524",
     "region": "neck",
     "title": "Occipital Nerve Stimulation in Headache Management: An Umbrella Review of Efficacy and Safety.",
