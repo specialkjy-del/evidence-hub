@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="1080" height="1350" fill="#FFFFFF" />
+<rect x="0" y="0" width="1080" height="18" fill="#1E3A5F" />
+<rect x="80" y="95" width="72" height="8" rx="4" fill="#14B8A6" />
+<text x="80" y="175" font-size="60" font-weight="800" fill="#1E3A5F" letter-spacing="-1.5">임상에서는 이렇게</text>
+<rect x="80" y="250" width="920" height="260" rx="28" fill="#F0FDFA" stroke="#14B8A6" stroke-width="3" />
+<rect x="120" y="295" width="16" height="170" rx="8" fill="#14B8A6" />
+<text x="165" y="362" font-size="40" font-weight="700" fill="#1E3A5F">
+<tspan x="165" dy="0">단기 기능 회복이 우선이라면</tspan>
+<tspan x="165" dy="60">→ MCE를 고려</tspan>
+</text>
+<rect x="80" y="550" width="920" height="260" rx="28" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="3" />
+<rect x="120" y="595" width="16" height="170" rx="8" fill="#1E3A5F" />
+<text x="165" y="662" font-size="40" font-weight="700" fill="#1E3A5F">
+<tspan x="165" dy="0">장기 통증 완화가 목표라면</tspan>
+<tspan x="165" dy="60">→ 두 운동 모두 선택지</tspan>
+</text>
+<rect x="80" y="855" width="920" height="285" rx="28" fill="#1E3A5F" />
+<circle cx="150" cy="945" r="14" fill="#14B8A6" />
+<text x="190" y="962" font-size="40" font-weight="700" fill="#FFFFFF">
+<tspan x="190" dy="0">어느 쪽도 ‘정답’이라고</tspan>
+<tspan x="190" dy="60">단정하기는 일러요</tspan>
+</text>
+<line x1="80" y1="1220" x2="1000" y2="1220" stroke="#E2E8F0" stroke-width="2" />
+<text x="80" y="1275" font-size="26" font-weight="600" fill="#64748B">KAOMPT 광주지회 · 근거로 보는 정형도수 #4</text>
+<text x="1000" y="1275" text-anchor="end" font-size="26" font-weight="700" fill="#1E3A5F">7/8</text>
+</svg>
