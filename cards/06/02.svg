@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="1080" height="1350" fill="#FFFFFF" />
+<rect x="0" y="0" width="1080" height="18" fill="#1E3A5F" />
+<rect x="80" y="95" width="72" height="8" rx="4" fill="#14B8A6" />
+<text x="80" y="175" font-size="56" font-weight="800" fill="#1E3A5F" letter-spacing="-1.5">침상 안정 vs 활동 유지</text>
+<rect x="80" y="245" width="920" height="470" rx="28" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<text x="130" y="330" font-size="40" font-weight="800" fill="#1E3A5F" letter-spacing="-1">
+<tspan x="130" dy="0">좌골신경통 · 통증 SMD −0.03</tspan>
+<tspan x="130" dy="54">(95% CI −0.24 ~ 0.18)</tspan>
+</text>
+<rect x="130" y="455" width="820" height="210" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+<line x1="540" y1="475" x2="540" y2="615" stroke="#14B8A6" stroke-width="4" stroke-dasharray="8,6" />
+<text x="540" y="645" text-anchor="middle" font-size="24" font-weight="800" fill="#14B8A6">0</text>
+<line x1="388" y1="545" x2="654" y2="545" stroke="#1E3A5F" stroke-width="10" stroke-linecap="round" />
+<line x1="388" y1="528" x2="388" y2="562" stroke="#1E3A5F" stroke-width="6" />
+<line x1="654" y1="528" x2="654" y2="562" stroke="#1E3A5F" stroke-width="6" />
+<circle cx="521" cy="545" r="18" fill="#14B8A6" stroke="#1E3A5F" stroke-width="5" />
+<text x="160" y="645" font-size="22" font-weight="600" fill="#64748B">← 침상 안정 유리</text>
+<text x="920" y="645" text-anchor="end" font-size="22" font-weight="600" fill="#64748B">활동 유지 유리 →</text>
+<rect x="80" y="750" width="920" height="125" rx="22" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2.5" />
+<circle cx="145" cy="812" r="14" fill="#14B8A6" />
+<text x="185" y="826" font-size="38" font-weight="700" fill="#1E3A5F">Cochrane 리뷰 (Dahm 2010) · 중등도 근거</text>
+<rect x="80" y="915" width="920" height="235" rx="24" fill="#1E3A5F" />
+<rect x="115" y="955" width="12" height="155" rx="6" fill="#14B8A6" />
+<text x="155" y="1020" font-size="38" font-weight="700" fill="#FFFFFF" letter-spacing="-1">
+<tspan x="155" dy="0">누워 쉬어도 더 낫지 않아요</tspan>
+<tspan x="155" dy="58">기능도 차이 거의 없음 (SMD 0.19)</tspan>
+</text>
+<line x1="80" y1="1220" x2="1000" y2="1220" stroke="#E2E8F0" stroke-width="2" />
+<text x="80" y="1275" font-size="26" font-weight="600" fill="#64748B">부위별 근거 허브 · 근거로 보는 재활 #6</text>
+<text x="1000" y="1275" text-anchor="end" font-size="26" font-weight="700" fill="#1E3A5F">2/7</text>
+</svg>

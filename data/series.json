@@ -1,100 +1,149 @@
 [
- {
-  "no": 1,
-  "series": "근거로 보는 테이핑",
-  "title": "키네지오 테이핑, 정말 효과가 있을까?",
-  "region": "general",
-  "date": "2026-12-03",
-  "status": "제작 완료",
-  "summary": "아무것도 안 할 때보다는 통증이 조금 줄지만, 가짜 테이핑과는 뚜렷한 차이가 없고, 운동에 더했을 때 추가 이득이 보인다.",
-  "url": "",
-  "refs": [
-   "25595290",
-   "29952880",
-   "41874378",
-   "32597199"
-  ],
-  "images": [
-   "cards/01/01.jpg",
-   "cards/01/02.jpg",
-   "cards/01/03.jpg",
-   "cards/01/04.jpg",
-   "cards/01/05.jpg",
-   "cards/01/06.jpg",
-   "cards/01/07.jpg"
-  ]
- },
- {
-  "no": 2,
-  "series": "근거로 보는 정형도수",
-  "title": "거북목, 자세만 고치면 목이 덜 아플까?",
-  "region": "neck",
-  "date": "2026-12-03",
-  "status": "제작 완료",
-  "summary": "성인에서 거북목과 목 통증은 관련이 있지만 원인인지는 모른다. 치료적 운동은 각도와 통증을 함께 개선하고, 가이드라인은 도수치료와 운동의 다중 접근을 권고한다.",
-  "url": "",
-  "refs": [
-   "31773477",
-   "jospt-neck-2017",
-   "30107937",
-   "39791243"
-  ],
-  "images": [
-   "cards/02/01.jpg",
-   "cards/02/02.jpg",
-   "cards/02/03.jpg",
-   "cards/02/04.jpg",
-   "cards/02/05.jpg",
-   "cards/02/06.jpg",
-   "cards/02/07.jpg"
-  ]
- },
- {
-  "no": 3,
-  "series": "근거로 보는 재활",
-  "title": "림프부종, 운동하면 더 부을까?",
-  "region": "lymph",
-  "date": "2026-12-03",
-  "status": "제작 완료",
-  "summary": "림프부종은 둘레 2 cm 하나가 아니라 기준선 대비 변화와 여러 측정법으로 진단한다. 감독 아래 점진적 근력·유산소 운동은 권고(A)되고, 압박이 치료의 중심이며 MLD는 보조 수단이다.",
-  "url": "",
-  "refs": [
-   "apta-bcrl-2020",
-   "apta-uql-dx-2017",
-   "isl-2023"
-  ],
-  "images": [
-   "cards/03/01.jpg",
-   "cards/03/02.jpg",
-   "cards/03/03.jpg",
-   "cards/03/04.jpg",
-   "cards/03/05.jpg",
-   "cards/03/06.jpg",
-   "cards/03/07.jpg",
-   "cards/03/08.jpg"
-  ]
- },
- {
-  "no": 4,
-  "series": "근거로 보는 정형도수",
-  "title": "만성 요통, 운동조절운동이 일반 운동보다 나을까?",
-  "region": "lowback",
-  "date": "2026-12-07",
-  "status": "검토 필요",
-  "summary": "RCT 8편(459명) 메타분석에서 운동조절운동은 중재 직후 통증·장애를 일반 운동보다 더 줄였지만, 장기 통증에서는 뚜렷한 차이가 없었고 근거 확실성은 매우 낮았다.",
-  "url": "",
-  "refs": [
-   "43133788"
-  ],
-  "images": [
-   "cards/04/01.jpg",
-   "cards/04/02.jpg",
-   "cards/04/03.jpg",
-   "cards/04/04.jpg",
-   "cards/04/05.jpg",
-   "cards/04/06.jpg",
-   "cards/04/07.jpg",
-   "cards/04/08.jpg"
-  ]
- }
+  {
+    "no": 1,
+    "series": "근거로 보는 테이핑",
+    "title": "키네지오 테이핑, 정말 효과가 있을까?",
+    "region": "general",
+    "date": "2026-12-03",
+    "status": "제작 완료",
+    "summary": "아무것도 안 할 때보다는 통증이 조금 줄지만, 가짜 테이핑과는 뚜렷한 차이가 없고, 운동에 더했을 때 추가 이득이 보인다.",
+    "url": "",
+    "refs": [
+      "25595290",
+      "29952880",
+      "41874378",
+      "32597199"
+    ],
+    "images": [
+      "cards/01/01.jpg",
+      "cards/01/02.jpg",
+      "cards/01/03.jpg",
+      "cards/01/04.jpg",
+      "cards/01/05.jpg",
+      "cards/01/06.jpg",
+      "cards/01/07.jpg"
+    ]
+  },
+  {
+    "no": 2,
+    "series": "근거로 보는 정형도수",
+    "title": "거북목, 자세만 고치면 목이 덜 아플까?",
+    "region": "neck",
+    "date": "2026-12-03",
+    "status": "제작 완료",
+    "summary": "성인에서 거북목과 목 통증은 관련이 있지만 원인인지는 모른다. 치료적 운동은 각도와 통증을 함께 개선하고, 가이드라인은 도수치료와 운동의 다중 접근을 권고한다.",
+    "url": "",
+    "refs": [
+      "31773477",
+      "jospt-neck-2017",
+      "30107937",
+      "39791243"
+    ],
+    "images": [
+      "cards/02/01.jpg",
+      "cards/02/02.jpg",
+      "cards/02/03.jpg",
+      "cards/02/04.jpg",
+      "cards/02/05.jpg",
+      "cards/02/06.jpg",
+      "cards/02/07.jpg"
+    ]
+  },
+  {
+    "no": 3,
+    "series": "근거로 보는 재활",
+    "title": "림프부종, 운동하면 더 부을까?",
+    "region": "lymph",
+    "date": "2026-12-03",
+    "status": "제작 완료",
+    "summary": "림프부종은 둘레 2 cm 하나가 아니라 기준선 대비 변화와 여러 측정법으로 진단한다. 감독 아래 점진적 근력·유산소 운동은 권고(A)되고, 압박이 치료의 중심이며 MLD는 보조 수단이다.",
+    "url": "",
+    "refs": [
+      "apta-bcrl-2020",
+      "apta-uql-dx-2017",
+      "isl-2023"
+    ],
+    "images": [
+      "cards/03/01.jpg",
+      "cards/03/02.jpg",
+      "cards/03/03.jpg",
+      "cards/03/04.jpg",
+      "cards/03/05.jpg",
+      "cards/03/06.jpg",
+      "cards/03/07.jpg",
+      "cards/03/08.jpg"
+    ]
+  },
+  {
+    "no": 4,
+    "series": "근거로 보는 정형도수",
+    "title": "만성 요통, 운동조절운동이 일반 운동보다 나을까?",
+    "region": "lowback",
+    "date": "2026-12-07",
+    "status": "검토 필요",
+    "summary": "RCT 8편(459명) 메타분석에서 운동조절운동은 중재 직후 통증·장애를 일반 운동보다 더 줄였지만, 장기 통증에서는 뚜렷한 차이가 없었고 근거 확실성은 매우 낮았다.",
+    "url": "",
+    "refs": [
+      "43133788"
+    ],
+    "images": [
+      "cards/04/01.jpg",
+      "cards/04/02.jpg",
+      "cards/04/03.jpg",
+      "cards/04/04.jpg",
+      "cards/04/05.jpg",
+      "cards/04/06.jpg",
+      "cards/04/07.jpg",
+      "cards/04/08.jpg"
+    ]
+  },
+  {
+    "no": 5,
+    "series": "근거로 보는 재활",
+    "title": "목 통증, 스트레칭만으로 충분할까?",
+    "region": "neck",
+    "date": "2026-12-10",
+    "status": "검토 필요",
+    "summary": "만성 목 통증에서 스트레칭이나 지구력 운동만으로는 효과가 미미했고, 목·견갑흉곽 근력운동과 스트레칭을 함께 하면 치료 직후 통증이 줄었다(SMD −0.35, 중등도 근거). JOSPT 지침도 복합 운동을 권고한다. 고품질 근거는 아직 없어 개인차를 고려해야 한다.",
+    "url": "",
+    "refs": [
+      "jospt-neck-2017",
+      "22895940",
+      "Gross 2015 Cochrane",
+      "Ylinen 2003 JAMA"
+    ],
+    "images": [
+      "cards/05/01.jpg",
+      "cards/05/02.jpg",
+      "cards/05/03.jpg",
+      "cards/05/04.jpg",
+      "cards/05/05.jpg",
+      "cards/05/06.jpg",
+      "cards/05/07.jpg"
+    ]
+  },
+  {
+    "no": 6,
+    "series": "근거로 보는 재활",
+    "title": "허리 디스크, 누워서 쉬어야 할까?",
+    "region": "lowback",
+    "date": "2026-12-10",
+    "status": "검토 필요",
+    "summary": "좌골신경통에서 침상 안정은 활동 유지보다 통증·기능에 이점이 없었다(Cochrane). 비수술 치료 후 탈출 디스크의 약 3분의 2가 흡수되며, 많이 튀어나온 유형일수록 흡수율이 높았다. NICE는 활동 유지와 운동을 권고한다. 마미증후군 신호는 즉시 진료가 필요하다.",
+    "url": "",
+    "refs": [
+      "Dahm 2010 Cochrane",
+      "Zhong 2017 Pain Physician",
+      "NICE NG59"
+    ],
+    "images": [
+      "cards/06/01.jpg",
+      "cards/06/02.jpg",
+      "cards/06/03.jpg",
+      "cards/06/04.jpg",
+      "cards/06/05.jpg",
+      "cards/06/06.jpg",
+      "cards/06/07.jpg"
+    ]
+  }
 ]

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="1080" height="1350" fill="#FFFFFF" />
+<rect x="0" y="0" width="1080" height="18" fill="#1E3A5F" />
+<rect x="80" y="95" width="72" height="8" rx="4" fill="#14B8A6" />
+<text x="80" y="175" font-size="56" font-weight="800" fill="#1E3A5F" letter-spacing="-1.5">1년 근력운동 RCT</text>
+<rect x="80" y="245" width="920" height="300" rx="28" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<text x="130" y="335" font-size="40" font-weight="800" fill="#1E3A5F" letter-spacing="-1">
+<tspan x="130" dy="0">만성 목 통증 여성 사무직 180명</tspan>
+<tspan x="130" dy="56">12개월 근력·지구력 훈련</tspan>
+</text>
+<text x="130" y="480" font-size="34" font-weight="600" fill="#64748B" letter-spacing="-1">
+<tspan x="130" dy="0">Ylinen J, et al. JAMA 2003</tspan>
+</text>
+<rect x="80" y="585" width="920" height="132" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<circle cx="138" cy="651" r="24" fill="#14B8A6" />
+<text x="138" y="661" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">1</text>
+<text x="190" y="633" font-size="36" font-weight="800" fill="#1E3A5F">근력 훈련군: 통증·장애 감소</text>
+<text x="190" y="671" font-size="27" font-weight="500" fill="#64748B">고무밴드 등척성 근력 운동</text>
+<rect x="80" y="735" width="920" height="132" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<circle cx="138" cy="801" r="24" fill="#14B8A6" />
+<text x="138" y="811" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">2</text>
+<text x="190" y="783" font-size="36" font-weight="800" fill="#1E3A5F">지구력 훈련군: 통증·장애 감소</text>
+<text x="190" y="821" font-size="27" font-weight="500" fill="#64748B">가벼운 반복 운동</text>
+<rect x="80" y="885" width="920" height="132" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<circle cx="138" cy="951" r="24" fill="#14B8A6" />
+<text x="138" y="961" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">3</text>
+<text x="190" y="933" font-size="36" font-weight="800" fill="#1E3A5F">스트레칭·유산소만: 덜 효과적</text>
+<text x="190" y="971" font-size="27" font-weight="500" fill="#64748B">대조군도 스트레칭과 유산소는 했음</text>
+<line x1="80" y1="1220" x2="1000" y2="1220" stroke="#E2E8F0" stroke-width="2" />
+<text x="80" y="1275" font-size="26" font-weight="600" fill="#64748B">부위별 근거 허브 · 근거로 보는 재활 #5</text>
+<text x="1000" y="1275" text-anchor="end" font-size="26" font-weight="700" fill="#1E3A5F">4/7</text>
+</svg>

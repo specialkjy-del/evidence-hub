@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="1080" height="1350" fill="#FFFFFF" />
+<rect x="0" y="0" width="1080" height="18" fill="#1E3A5F" />
+<rect x="80" y="95" width="72" height="8" rx="4" fill="#14B8A6" />
+<text x="80" y="175" font-size="56" font-weight="800" fill="#1E3A5F" letter-spacing="-1.5">NICE 지침 (NG59)</text>
+<rect x="80" y="230" width="920" height="172" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<circle cx="138" cy="316" r="24" fill="#14B8A6" />
+<text x="138" y="326" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">1</text>
+<text x="190" y="278" font-size="36" font-weight="800" fill="#1E3A5F">평소 활동을 이어가도록 격려</text>
+<text x="190" y="316" font-size="27" font-weight="500" fill="#64748B">누워 있기보다 움직이기</text>
+<rect x="80" y="420" width="920" height="172" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<circle cx="138" cy="506" r="24" fill="#14B8A6" />
+<text x="138" y="516" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">2</text>
+<text x="190" y="468" font-size="36" font-weight="800" fill="#1E3A5F">운동 프로그램 고려</text>
+<text x="190" y="506" font-size="27" font-weight="500" fill="#64748B">근력·유산소·심신 운동, 개인에 맞게</text>
+<rect x="80" y="610" width="920" height="172" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<circle cx="138" cy="696" r="24" fill="#14B8A6" />
+<text x="138" y="706" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">3</text>
+<text x="190" y="658" font-size="36" font-weight="800" fill="#1E3A5F">벨트·코르셋은 제공하지 않음</text>
+<text x="190" y="696" font-size="27" font-weight="500" fill="#64748B">근육이 지지대가 되어야</text>
+<rect x="80" y="800" width="920" height="172" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<circle cx="138" cy="886" r="24" fill="#14B8A6" />
+<text x="138" y="896" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">4</text>
+<text x="190" y="848" font-size="36" font-weight="800" fill="#1E3A5F">영상검사는 일상적으로 하지 않음</text>
+<text x="190" y="886" font-size="27" font-weight="500" fill="#64748B">1차 진료 단계에서</text>
+<text x="80" y="1060" font-size="26" font-weight="600" fill="#64748B" letter-spacing="-1">
+<tspan x="80" dy="0">NICE. Low back pain and sciatica in over 16s (2016, 2020 개정)</tspan>
+</text>
+<line x1="80" y1="1220" x2="1000" y2="1220" stroke="#E2E8F0" stroke-width="2" />
+<text x="80" y="1275" font-size="26" font-weight="600" fill="#64748B">부위별 근거 허브 · 근거로 보는 재활 #6</text>
+<text x="1000" y="1275" text-anchor="end" font-size="26" font-weight="700" fill="#1E3A5F">6/7</text>
+</svg>

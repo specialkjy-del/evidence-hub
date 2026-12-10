@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="1080" height="1350" fill="#FFFFFF" />
+<rect x="0" y="0" width="1080" height="18" fill="#1E3A5F" />
+<rect x="80" y="95" width="72" height="8" rx="4" fill="#14B8A6" />
+<text x="80" y="175" font-size="56" font-weight="800" fill="#1E3A5F" letter-spacing="-1.5">스트레칭만 했을 때</text>
+<rect x="80" y="245" width="920" height="420" rx="28" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<text x="130" y="340" font-size="40" font-weight="800" fill="#1E3A5F" letter-spacing="-1">
+<tspan x="130" dy="0">목·어깨·어깨뼈 부위에</tspan>
+<tspan x="130" dy="56">스트레칭이나 지구력 운동만 하면</tspan>
+</text>
+<text x="130" y="500" font-size="52" font-weight="800" fill="#14B8A6" letter-spacing="-1">
+<tspan x="130" dy="0">통증·기능 효과가</tspan>
+<tspan x="130" dy="70">미미했어요</tspan>
+</text>
+<rect x="80" y="705" width="920" height="125" rx="22" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2.5" />
+<circle cx="145" cy="767" r="14" fill="#14B8A6" />
+<text x="185" y="781" font-size="38" font-weight="700" fill="#1E3A5F">Cochrane 리뷰 27편 · 2,485명 (2015)</text>
+<rect x="80" y="870" width="920" height="235" rx="24" fill="#1E3A5F" />
+<rect x="115" y="910" width="12" height="155" rx="6" fill="#14B8A6" />
+<text x="155" y="975" font-size="38" font-weight="700" fill="#FFFFFF" letter-spacing="-1">
+<tspan x="155" dy="0">‘늘리기’만으로는 부족하고,</tspan>
+<tspan x="155" dy="58">근력운동을 함께 해야 해요</tspan>
+</text>
+<line x1="80" y1="1220" x2="1000" y2="1220" stroke="#E2E8F0" stroke-width="2" />
+<text x="80" y="1275" font-size="26" font-weight="600" fill="#64748B">부위별 근거 허브 · 근거로 보는 재활 #5</text>
+<text x="1000" y="1275" text-anchor="end" font-size="26" font-weight="700" fill="#1E3A5F">2/7</text>
+</svg>

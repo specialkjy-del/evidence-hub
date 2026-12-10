@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="1080" height="1350" fill="#FFFFFF" />
+<rect x="0" y="0" width="1080" height="18" fill="#1E3A5F" />
+<rect x="80" y="95" width="72" height="8" rx="4" fill="#14B8A6" />
+<text x="80" y="175" font-size="56" font-weight="800" fill="#1E3A5F" letter-spacing="-1.5">알아둘 점</text>
+<rect x="80" y="245" width="920" height="300" rx="28" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<text x="130" y="335" font-size="38" font-weight="800" fill="#1E3A5F" letter-spacing="-1">
+<tspan x="130" dy="0">목 운동 연구는 아직 고품질 근거가</tspan>
+<tspan x="130" dy="56">없어 효과에 불확실성이 있어요</tspan>
+</text>
+<text x="130" y="480" font-size="30" font-weight="600" fill="#64748B" letter-spacing="-1">
+<tspan x="130" dy="0">개인차가 있고, 꾸준히 몇 주~몇 달 해야 해요</tspan>
+</text>
+<rect x="80" y="585" width="920" height="300" rx="24" fill="#1E3A5F" />
+<rect x="115" y="625" width="12" height="220" rx="6" fill="#14B8A6" />
+<text x="155" y="690" font-size="38" font-weight="700" fill="#FFFFFF" letter-spacing="-1">
+<tspan x="155" dy="0">이럴 땐 진료가 먼저</tspan>
+<tspan x="155" dy="58">팔 저림·힘 빠짐 · 외상 후 통증</tspan>
+<tspan x="155" dy="58">열·체중 감소 · 심한 두통·어지럼</tspan>
+</text>
+<text x="80" y="990" font-size="26" font-weight="600" fill="#64748B" letter-spacing="-1">
+<tspan x="80" dy="0">근거: Kay 2012 · Gross 2015 (Cochrane CD004250) · Ylinen 2003</tspan>
+<tspan x="80" dy="44">JOSPT Neck Pain CPG 2017 · Blomgren 2018 (BMC MSD)</tspan>
+<tspan x="80" dy="44">이 카드는 교육용 요약이며 개인 진단·치료를 대신하지 않습니다.</tspan>
+</text>
+<line x1="80" y1="1220" x2="1000" y2="1220" stroke="#E2E8F0" stroke-width="2" />
+<text x="80" y="1275" font-size="26" font-weight="600" fill="#64748B">부위별 근거 허브 · 근거로 보는 재활 #5</text>
+<text x="1000" y="1275" text-anchor="end" font-size="26" font-weight="700" fill="#1E3A5F">7/7</text>
+</svg>

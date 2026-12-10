@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="1080" height="1350" fill="#FFFFFF" />
+<rect x="0" y="0" width="1080" height="18" fill="#1E3A5F" />
+<rect x="80" y="95" width="72" height="8" rx="4" fill="#14B8A6" />
+<text x="80" y="175" font-size="56" font-weight="800" fill="#1E3A5F" letter-spacing="-1.5">‘앉으면 디스크 압력 최고’?</text>
+<rect x="80" y="245" width="920" height="360" rx="28" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<text x="130" y="335" font-size="38" font-weight="800" fill="#1E3A5F" letter-spacing="-1">
+<tspan x="130" dy="0">1960년대 연구에서 나온 통념</tspan>
+<tspan x="130" dy="56">1999년 생체 내 측정에서는</tspan>
+</text>
+<text x="130" y="490" font-size="38" font-weight="800" fill="#14B8A6" letter-spacing="-1">
+<tspan x="130" dy="0">앉기가 서기보다 부하가 높다는</tspan>
+<tspan x="130" dy="56">결과가 확인되지 않았어요</tspan>
+</text>
+<rect x="80" y="645" width="920" height="125" rx="22" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2.5" />
+<circle cx="145" cy="707" r="14" fill="#14B8A6" />
+<text x="185" y="721" font-size="38" font-weight="700" fill="#1E3A5F">Wilke 1999 (Spine) 디스크 내압 측정</text>
+<rect x="80" y="810" width="920" height="300" rx="24" fill="#1E3A5F" />
+<rect x="115" y="850" width="12" height="220" rx="6" fill="#14B8A6" />
+<text x="155" y="915" font-size="38" font-weight="700" fill="#FFFFFF" letter-spacing="-1">
+<tspan x="155" dy="0">문제는 ‘앉기’ 자체보다</tspan>
+<tspan x="155" dy="58">오래 같은 자세로 있는 것</tspan>
+<tspan x="155" dy="58">30~40분마다 자세 바꾸기</tspan>
+</text>
+<line x1="80" y1="1220" x2="1000" y2="1220" stroke="#E2E8F0" stroke-width="2" />
+<text x="80" y="1275" font-size="26" font-weight="600" fill="#64748B">부위별 근거 허브 · 근거로 보는 재활 #6</text>
+<text x="1000" y="1275" text-anchor="end" font-size="26" font-weight="700" fill="#1E3A5F">5/7</text>
+</svg>

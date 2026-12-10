@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="1080" height="1350" fill="#FFFFFF" />
+<rect x="0" y="0" width="1080" height="18" fill="#1E3A5F" />
+<rect x="80" y="95" width="72" height="8" rx="4" fill="#14B8A6" />
+<text x="80" y="175" font-size="56" font-weight="800" fill="#1E3A5F" letter-spacing="-1.5">바로 병원에 가야 할 신호</text>
+<rect x="80" y="245" width="920" height="380" rx="24" fill="#1E3A5F" />
+<rect x="115" y="285" width="12" height="300" rx="6" fill="#14B8A6" />
+<text x="155" y="350" font-size="38" font-weight="700" fill="#FFFFFF" letter-spacing="-1">
+<tspan x="155" dy="0">소변·대변 조절 이상</tspan>
+<tspan x="155" dy="58">안장 부위(엉덩이·항문 주변) 감각 저하</tspan>
+<tspan x="155" dy="58">다리 힘이 점점 빠짐 · 발끝 들기 어려움</tspan>
+<tspan x="155" dy="58">열 · 체중 감소 · 암 병력</tspan>
+</text>
+<text x="130" y="735" font-size="34" font-weight="700" fill="#1E3A5F" letter-spacing="-1">
+<tspan x="130" dy="0">마미증후군 등 응급일 수 있어요</tspan>
+</text>
+<text x="80" y="880" font-size="26" font-weight="600" fill="#64748B" letter-spacing="-1">
+<tspan x="80" dy="0">근거: Dahm 2010 (Cochrane CD007612) · Zhong 2017 (Pain Physician)</tspan>
+<tspan x="80" dy="44">J Neurosurg Spine 2023 · Wilke 1999 (Spine) · NICE NG59</tspan>
+<tspan x="80" dy="44">이 카드는 교육용 요약이며 개인 진단·치료를 대신하지 않습니다.</tspan>
+</text>
+<line x1="80" y1="1220" x2="1000" y2="1220" stroke="#E2E8F0" stroke-width="2" />
+<text x="80" y="1275" font-size="26" font-weight="600" fill="#64748B">부위별 근거 허브 · 근거로 보는 재활 #6</text>
+<text x="1000" y="1275" text-anchor="end" font-size="26" font-weight="700" fill="#1E3A5F">7/7</text>
+</svg>

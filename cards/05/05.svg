@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="1080" height="1350" fill="#FFFFFF" />
+<rect x="0" y="0" width="1080" height="18" fill="#1E3A5F" />
+<rect x="80" y="95" width="72" height="8" rx="4" fill="#14B8A6" />
+<text x="80" y="175" font-size="56" font-weight="800" fill="#1E3A5F" letter-spacing="-1.5">지침은 뭐라고 할까?</text>
+<rect x="80" y="230" width="920" height="125" rx="22" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2.5" />
+<circle cx="145" cy="292" r="14" fill="#14B8A6" />
+<text x="185" y="306" font-size="38" font-weight="700" fill="#1E3A5F">JOSPT 목 통증 임상진료지침 (2017)</text>
+<rect x="80" y="395" width="920" height="142" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<circle cx="138" cy="466" r="24" fill="#14B8A6" />
+<text x="138" y="476" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">1</text>
+<text x="190" y="443" font-size="36" font-weight="800" fill="#1E3A5F">급성 + 가동성 결손 (B)</text>
+<text x="190" y="481" font-size="27" font-weight="500" fill="#64748B">목 가동범위 운동, 견갑흉곽·팔 근력 운동</text>
+<rect x="80" y="555" width="920" height="142" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<circle cx="138" cy="626" r="24" fill="#14B8A6" />
+<text x="138" y="636" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">2</text>
+<text x="190" y="603" font-size="36" font-weight="800" fill="#1E3A5F">만성 + 가동성 결손 (B)</text>
+<text x="190" y="641" font-size="27" font-weight="500" fill="#64748B">경부·견갑흉곽 복합 운동 + 도수치료</text>
+<rect x="80" y="715" width="920" height="142" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<circle cx="138" cy="786" r="24" fill="#14B8A6" />
+<text x="138" y="796" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">3</text>
+<text x="190" y="763" font-size="36" font-weight="800" fill="#1E3A5F">만성 + 운동 협응 손상 (C)</text>
+<text x="190" y="801" font-size="27" font-weight="500" fill="#64748B">개별화된 점진적 근력·지구력·협응 운동</text>
+<rect x="80" y="895" width="920" height="220" rx="24" fill="#1E3A5F" />
+<rect x="115" y="935" width="12" height="140" rx="6" fill="#14B8A6" />
+<text x="155" y="1000" font-size="38" font-weight="700" fill="#FFFFFF" letter-spacing="-1">
+<tspan x="155" dy="0">운동은 ‘복합’으로,</tspan>
+<tspan x="155" dy="58">도수치료는 운동과 묶어서</tspan>
+</text>
+<line x1="80" y1="1220" x2="1000" y2="1220" stroke="#E2E8F0" stroke-width="2" />
+<text x="80" y="1275" font-size="26" font-weight="600" fill="#64748B">부위별 근거 허브 · 근거로 보는 재활 #5</text>
+<text x="1000" y="1275" text-anchor="end" font-size="26" font-weight="700" fill="#1E3A5F">5/7</text>
+</svg>
