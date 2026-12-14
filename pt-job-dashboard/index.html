@@ -185,12 +185,18 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
       <select class='dash-select' id='f-new' aria-label='경력'>
         <option value=''>경력 전체</option><option value='y'>신입 지원 가능</option>
       </select>
+      <select class='dash-select' id='f-pay' aria-label='급여 공개'>
+        <option value=''>급여 전체</option><option value='y'>연봉·월급 공개</option><option value='w'>시급·일당·건당</option><option value='n'>급여 미공개</option>
+      </select>
+      <select class='dash-select' id='f-sort' aria-label='정렬'>
+        <option value=''>최근 등록순</option><option value='pay-desc'>급여 높은 순</option><option value='pay-asc'>급여 낮은 순</option>
+      </select>
       <button class='dash-btn' id='f-reset' type='button'>필터 초기화</button>
     </div>
     <div class='cnt' data-draw='list-count'>—</div>
     <div class='tw list'>
       <table data-source='cls' data-row-key='키'>
-        <thead><tr><th data-field='지역'>지역</th><th data-field='기관유형'>유형</th><th data-field='병원세부'>병원 세부</th><th data-field='분야'>분야</th><th data-field='기관명'>기관 · 공고</th><th data-field='경력'>경력</th><th data-field='고용형태'>고용</th><th data-field='급여'>급여</th><th data-field='마감'>마감</th></tr></thead>
+        <thead><tr><th data-field='지역'>지역</th><th data-field='기관유형'>유형</th><th data-field='병원세부'>병원 세부</th><th data-field='분야'>분야</th><th data-field='기관명'>기관 · 공고</th><th data-field='경력'>경력</th><th data-field='고용형태'>고용</th><th data-field='급여' id='th-pay' class='pick' title='누르면 급여순으로 정렬'>급여 ↕</th><th data-field='마감'>마감</th></tr></thead>
         <tbody data-draw='list'></tbody>
       </table>
     </div>
@@ -222,6 +228,7 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
       <li><b>병원 세부 유형</b> (병원급에만): 요양병원 → 한방병원 → <b>회복기 재활 전문병원</b>(재활병원·재활의학과병원·회복기·보바스 등) → <b>수술 전문병원(관절·척추)</b>(관절·척추·정형외과·신경외과 병원, 사람인 업종 '전문병원') → 일반 병원 순서로 붙입니다. 보건복지부 지정 재활의료기관·전문병원 명단과 대조한 것이 아니라 이름·업종 키워드 기준입니다.</li>
       <li><b>분야</b>: 신경계 = 신경계·뇌졸중·재활(의학과)병원·소아·로봇 등 / 노인·요양재활 = 요양병원·노인전문 / 근골격계 = 도수·정형·통증·척추·관절·재활의학과의원·한방병원 등 / 나머지는 일반·기타.</li>
       <li>사람인·인크루트는 현재 올라 있는 공고, 잡알리오·클린아이·병원 채용 사이트는 최근 90일 공고(마감 포함)입니다. 작업치료사·언어재활사·심리사만 뽑는 공고는 뺐습니다.</li>
+      <li><b>급여</b>: 사람인·인크루트에 적힌 금액입니다. 1,000만원 이상은 연봉, 100~999만원은 월급으로 보고 정렬할 때 ×12로 연봉 환산합니다. 원 단위 금액은 시급·일당·방문 건당이 섞여 있어 따로 묶어 그 뒤에 놓고, 급여를 적지 않은 공고(면접 후 결정 등)는 맨 뒤입니다.</li>
       <li>같은 공고가 여러 곳에 올라온 경우 한 건으로 셉니다. 키워드 자동 분류라 일부는 잘못 분류될 수 있습니다.</li>
     </ul>
   </details>
@@ -234,7 +241,7 @@ window.PJ = {
   ORGS: ['대학병원급', '3차·종합병원급', '공공기관', '병원급', '의원급', '요양·복지시설', '기타(센터·기업)'],
   HSUBS: ['회복기 재활 전문병원', '수술 전문병원(관절·척추)', '요양병원', '한방병원', '일반 병원'],
   SPECS: ['근골격계(도수)', '신경계', '노인·요양재활', '일반·기타'],
-  f: { status: '모집중', region: '', org: '', hsub: '', spec: '', src: '', neu: '' },
+  f: { status: '모집중', region: '', org: '', hsub: '', spec: '', src: '', neu: '', pay: '', sort: '' },
 };
 
 dash.calc('cls', {
@@ -265,8 +272,18 @@ dash.calc('cls', {
       if (/도수|정형외과|마취통증|통증|척추|관절|마디|튼튼|스포츠|재활의학과|신경외과|한방병원|추나|근골격|365|교통사고/.test(a)) return '근골격계(도수)';
       return '일반·기타';
     };
+    // 급여: 1,000만원 이상 = 연봉, 100~999만원 = 월급(연봉 환산 ×12), 원 단위 = 시급·일당·건당(섞여 있어 따로 묶음)
+    const payOf = (s) => {
+      const t = String(s || '').replace(/\s/g, '');
+      const n = Number(((t.match(/[\d,]+/) || [''])[0]).replace(/,/g, '')) || 0;
+      if (n && /만원$/.test(t) && n >= 1000) return { 구분: '연봉', 연: n, 원: 0, 표시: '연 ' + n.toLocaleString() + '만원' };
+      if (n && /만원$/.test(t) && n >= 100) return { 구분: '월급', 연: n * 12, 원: 0, 표시: '월 ' + n.toLocaleString() + '만원' };
+      if (n && /원$/.test(t)) { const w = /만원$/.test(t) ? n * 10000 : n; return { 구분: '시급·일당·건당', 연: null, 원: w, 표시: w.toLocaleString() + '원' }; }
+      return { 구분: '미공개', 연: null, 원: 0, 표시: '' };
+    };
     return jobs.map((r) => {
       const a = [r.corp, r.title].join(' ');
+      const pp = payOf(r.pay);
       const o = org(r.corp || '', r.sector || '');
       return {
         키: r.id || (r.region + '-' + r.corp + '-' + r.title),
@@ -279,7 +296,7 @@ dash.calc('cls', {
         분야: spec(a + ' ' + (r.sector || '')),
         기관명: r.corp, 공고제목: r.title, 근무지: r.place,
         경력: r.career, 신입가능: /신입|경력무관/.test(r.career || '') ? 'Y' : 'N',
-        고용형태: r.type, 급여: r.pay, 마감: r.deadline, 등록일: r.reg, 확인: r.check || '', 링크: r.url,
+        고용형태: r.type, 급여: pp.표시, 급여구분: pp.구분, 연봉환산: pp.연, 급여원: pp.원, 마감: r.deadline, 등록일: r.reg, 확인: r.check || '', 링크: r.url,
       };
     });
   },
@@ -491,6 +508,12 @@ dash.calc('nat', {
   });
 
   const td = (v) => { const e = document.createElement('td'); e.textContent = v || ''; return e; };
+  const payCell = (r) => {
+    const e = document.createElement('td'); e.style.whiteSpace = 'nowrap'; e.textContent = r.급여 || '';
+    const note = r.급여구분 === '월급' ? `연 ${fmt(r.연봉환산)}만 환산` : r.급여구분 === '시급·일당·건당' ? '시급·일당·건당' : '';
+    if (note) { const s = document.createElement('div'); s.style.fontSize = '11px'; s.style.color = 'var(--color-fg-muted)'; s.textContent = note; e.append(s); }
+    return e;
+  };
   const tag = (v, color) => {
     const e = document.createElement('td');
     if (v) { const s = document.createElement('span'); s.className = 'tag'; if (color) s.style.setProperty('--c', color); else s.classList.add('plain'); s.textContent = v; e.append(s); }
@@ -531,29 +554,49 @@ dash.calc('nat', {
     }));
   });
 
-  const ids = { status: 'f-status', region: 'f-region', org: 'f-org', hsub: 'f-hsub', spec: 'f-spec', src: 'f-src', neu: 'f-new' };
+  const ids = { status: 'f-status', region: 'f-region', org: 'f-org', hsub: 'f-hsub', spec: 'f-spec', src: 'f-src', neu: 'f-new', pay: 'f-pay', sort: 'f-sort' };
   for (const [k, id] of Object.entries(ids)) {
     document.querySelectorAll('#' + id).forEach((sel) => sel.addEventListener('change', () => { PJ.f[k] = sel.value; dash.draw('list'); dash.draw('list-count'); }));
   }
+  const thPay = document.getElementById('th-pay');
+  if (thPay) thPay.addEventListener('click', () => {
+    PJ.f.sort = PJ.f.sort === 'pay-desc' ? 'pay-asc' : 'pay-desc';
+    const s = document.getElementById('f-sort'); if (s) s.value = PJ.f.sort;
+    dash.draw('list'); dash.draw('list-count');
+  });
   PJ.pick = (o) => {
-    PJ.f = Object.assign({ status: '모집중', region: '', org: '', hsub: '', spec: '', src: '', neu: '' }, o);
+    PJ.f = Object.assign({ status: '모집중', region: '', org: '', hsub: '', spec: '', src: '', neu: '', pay: '', sort: PJ.f.sort || '' }, o);
     for (const [k, id] of Object.entries(ids)) { const s = document.getElementById(id); if (s) s.value = PJ.f[k]; }
     dash.draw('list'); dash.draw('list-count');
     const c = document.getElementById('list-card'); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
-  const rs = document.getElementById('f-reset'); if (rs) rs.addEventListener('click', () => PJ.pick({}));
+  const rs = document.getElementById('f-reset'); if (rs) rs.addEventListener('click', () => PJ.pick({ sort: '' }));
   const filtered = () => {    const c = dash.data('cls'); if (c.status !== 'ok') return null;
     const f = PJ.f;
     const rg = (r) => !f.region || r.권역 === f.region || r.지역 === f.region;
-    return c.data.filter((r) => (!f.status || r.상태 === f.status) && rg(r) && (!f.org || r.기관유형 === f.org) &&
-      (!f.hsub || r.병원세부 === f.hsub) && (!f.spec || r.분야 === f.spec) && (!f.src || r.출처 === f.src) && (!f.neu || r.신입가능 === 'Y'));
+    const pf = (r) => !f.pay || (f.pay === 'y' ? (r.급여구분 === '연봉' || r.급여구분 === '월급') : f.pay === 'w' ? r.급여구분 === '시급·일당·건당' : r.급여구분 === '미공개');
+    const rows = c.data.filter((r) => (!f.status || r.상태 === f.status) && rg(r) && (!f.org || r.기관유형 === f.org) &&
+      (!f.hsub || r.병원세부 === f.hsub) && (!f.spec || r.분야 === f.spec) && (!f.src || r.출처 === f.src) && (!f.neu || r.신입가능 === 'Y') && pf(r));
+    if (f.sort) {
+      // 연봉·월급(연봉 환산) → 시급·일당·건당(원) → 미공개 순으로 묶고, 묶음 안에서 금액순
+      const d = f.sort === 'pay-desc' ? -1 : 1;
+      const grp = (r) => (r.연봉환산 != null ? 0 : r.급여원 ? 1 : 2);
+      const val = (r) => (r.연봉환산 != null ? r.연봉환산 : r.급여원 || 0);
+      rows.sort((a, b) => grp(a) - grp(b) || d * (val(a) - val(b)));
+    }
+    return rows;
   };
-  dash.draw('list-count', (el) => { const rows = filtered(); el.textContent = rows ? `${fmt(rows.length)}건` : '—'; });
+  dash.draw('list-count', (el) => {
+    const rows = filtered(); if (!rows) { el.textContent = '—'; return; }
+    const ys = rows.map((r) => r.연봉환산).filter((v) => v != null).sort((a, b) => a - b);
+    const med = ys.length ? (ys.length % 2 ? ys[(ys.length - 1) / 2] : Math.round((ys[ys.length / 2 - 1] + ys[ys.length / 2]) / 2)) : null;
+    el.textContent = `${fmt(rows.length)}건` + (ys.length ? ` · 연봉·월급 공개 ${fmt(ys.length)}건, 연봉 환산 중앙값 ${fmt(med)}만원 (최저 ${fmt(ys[0])} · 최고 ${fmt(ys[ys.length - 1])}만원)` : '');
+  });
   dash.draw('list', (tb) => {
     const rows = filtered(); if (!rows) { tb.replaceChildren(); return; }
     tb.replaceChildren(...rows.map((r) => {
       const tr = document.createElement('tr'); tr.dataset.key = r.키;
-      tr.append(td(r.지역), tag(r.기관유형, orgC(r.기관유형)), tag(r.병원세부, r.병원세부 ? hsubC(r.병원세부) : ''), tag(r.분야, specC(r.분야)), nameCell(r), td(r.경력), td(r.고용형태), td(r.급여), td(r.마감));
+      tr.append(td(r.지역), tag(r.기관유형, orgC(r.기관유형)), tag(r.병원세부, r.병원세부 ? hsubC(r.병원세부) : ''), tag(r.분야, specC(r.분야)), nameCell(r), td(r.경력), td(r.고용형태), payCell(r), td(r.마감));
       return tr;
     }));
   });
