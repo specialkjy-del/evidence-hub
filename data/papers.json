@@ -1,5 +1,80 @@
 [
   {
+    "pmid": "43155887",
+    "region": "shoulder",
+    "title": "Comparative Effects of Dry Needling, Routine Physiotherapy, and Their Combination on Pain, Disability and Shoulder Mobility in Individuals With Chronic Shoulder Pain and Posterior Shoulder Tightness: A Randomised Controlled Trial.",
+    "authors": "Ashkar Z, Otadi K, Ghofrani M",
+    "journal": "Musculoskeletal Care",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1002/msc.70312",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155887/",
+    "added": "2026-12-14",
+    "summary": null
+  },
+  {
+    "pmid": "43171581",
+    "region": "lowback",
+    "title": "Effect of an AI-Assisted Physiotherapy Program in Patients With Nonspecific Low Back Pain: Randomized Controlled Trial.",
+    "authors": "Schmitter F, et al.",
+    "journal": "J Med Internet Res",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.2196/104784",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43171581/",
+    "added": "2026-12-14",
+    "summary": null
+  },
+  {
+    "pmid": "43167724",
+    "region": "lowback",
+    "title": "The effect of functional inspiratory muscle training on diaphragm function and core stabilisation in patients with chronic non-specific low back pain: a randomised controlled trial.",
+    "authors": "Eyuboglu F, et al.",
+    "journal": "BMC Musculoskelet Disord",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1186/s12891-026-10646-x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167724/",
+    "added": "2026-12-14",
+    "summary": null
+  },
+  {
+    "pmid": "43155680",
+    "region": "lowback",
+    "title": "Effects of high-frequency rTMS targeting the primary motor cortex on pain, function, and brain network connectivity in patients with chronic nonspecific low back pain: an exploratory fNIRS analysis of a randomized sham-controlled trial.",
+    "authors": "Long D, et al.",
+    "journal": "J Orthop Surg Res",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1186/s13018-026-07246-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155680/",
+    "added": "2026-12-14",
+    "summary": null
+  },
+  {
+    "pmid": "43156096",
+    "region": "lowback",
+    "title": "Short-Term Therapeutic Outcomes of High-Voltage, Long-Duration Pulsed Radiofrequency Targeting the Lumbar Sympathetic Ganglion in Patients With Painful Diabetic Peripheral Neuropathy.",
+    "authors": "Huang X, et al.",
+    "journal": "Pain Res Manag",
+    "year": 2026,
+    "types": [
+      "Randomized Controlled Trial"
+    ],
+    "doi": "10.1155/prm/8461137",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43156096/",
+    "added": "2026-12-14",
+    "summary": null
+  },
+  {
     "pmid": "43129057",
     "region": "knee",
     "title": "Effects of cycling-based exercise on KOOS domains in adults with KOA: a systematic review and meta-analysis.",
