@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>물리치료사 구인 현황 대시보드 (경기·경북·전북·광주 + 전국 대학병원)</title>
-<meta name="claude:search" content="물리치료사 구인 공고를 기관 규모·지역·분야별로 정리한 대시보드입니다. 경기·경북·전북·광주의 모든 공고와 전국 대학병원 공고를 표와 막대그래프, 필터가 있는 목록으로 보여주고, 칸을 누르면 그 공고만 모아 봅니다. 채용 현황판, 구인 공고 모음이라고도 부릅니다.">
+<title>물리치료사 구인 현황 대시보드 (전국 4개 권역)</title>
+<meta name="claude:search" content="전국 물리치료사 구인 공고를 기관 규모·권역(수도권·충청권·호남제주권·영남강원권)·분야별로 정리한 대시보드입니다. 표와 막대그래프, 필터가 있는 목록으로 보여주고, 칸을 누르면 그 공고만 모아 봅니다. 채용 현황판, 구인 공고 모음이라고도 부릅니다.">
 <style>
 :root{--font-anthropic-sans:system-ui,-apple-system,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif;--font-anthropic-serif:Georgia,'Nanum Myeongjo',serif;
 --cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:28px;--cds-pad-lg:18px;--cds-radius:10px;
@@ -60,7 +60,7 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
 .pj tr.tot td{font-weight:var(--cds-font-weight-medium)}
 .pj .rowname{display:flex;align-items:center;gap:8px}
 .pj .bars{display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
-.pj .brow{display:grid;grid-template-columns:72px 1fr 52px;gap:var(--cds-gap-sm);align-items:center;font-size:var(--cds-font-size-caption)}
+.pj .brow{display:grid;grid-template-columns:84px 1fr 52px;gap:var(--cds-gap-sm);align-items:center;font-size:var(--cds-font-size-caption)}
 .pj .bar{display:flex;height:24px;border-radius:4px;overflow:hidden;background:var(--cds-chart-grid)}
 .pj .seg{display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;min-width:0;overflow:hidden;white-space:nowrap}
 .pj .legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:var(--cds-gap-md)}
@@ -83,13 +83,13 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
 
 <div class='pj'>
   <header id='top'>
-    <h1>물리치료사 구인 현황 — 경기·경북·전북·광주 + 전국 대학병원</h1>
+    <h1>물리치료사 구인 현황 — 전국 4개 권역</h1>
     <p class='lede' data-draw='lede'>—</p>
   </header>
 
   <section id='kpi' data-embeddable>
-    <h2>기관 규모별 모집 중인 공고 (경기·경북·전북·광주)</h2>
-    <p class='sub'>사람인·인크루트·잡알리오·클린아이 잡플러스·대학병원 채용 사이트를 합쳐 중복을 뺀 공고 (3일마다 다시 수집). 색은 아래 모든 표·목록에서 같은 기관 유형을 뜻합니다. <b>칸이나 표의 숫자를 누르면 아래 '전체 공고 목록'에 그 공고만 모입니다.</b></p>
+    <h2>기관 규모별 모집 중인 공고 (전국)</h2>
+    <p class='sub'>사람인·인크루트·잡알리오·클린아이 잡플러스·대학병원 채용 사이트를 합쳐 중복을 뺀 공고 (3일마다 다시 수집). 권역: 수도권(서울·경기·인천), 충청권(대전·세종·충북·충남), 호남제주권(광주·전북·전남·제주), 영남강원권(부산·대구·울산·경북·경남·강원). 색은 아래 모든 표·목록에서 같은 기관 유형을 뜻합니다. <b>칸이나 표의 숫자를 누르면 아래 '전체 공고 목록'에 그 공고만 모입니다.</b></p>
     <div class='tiles'>
       <div class='card tile'><div class='lab'>모집 중 전체</div><div class='num dash-skeleton' data-draw='k-total' data-source='kpi' data-field='전체' data-row='0'>—</div></div>
       <div class='card tile' data-org='대학병원급'><div class='lab'><i class='dot'></i>대학병원급</div><div class='num dash-skeleton' data-draw='k-univ' data-source='kpi' data-field='대학병원급' data-row='0'>—</div></div>
@@ -103,22 +103,22 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
 
   <div class='two'>
     <section class='card' id='matrix-card' data-embeddable>
-      <h2>기관 유형 × 지역 (모집 중)</h2>
+      <h2>기관 유형 × 권역 (모집 중)</h2>
       <p class='sub'>칸 색이 진할수록 공고가 많습니다</p>
       <div class='tw'>
         <table data-source='matrix' data-row-key='기관유형'>
-          <thead><tr><th data-field='기관유형'>기관 유형</th><th class='n' data-field='경기'>경기</th><th class='n' data-field='경북'>경북</th><th class='n' data-field='전북'>전북</th><th class='n' data-field='광주'>광주</th><th class='n' data-field='합계'>합계</th></tr></thead>
+          <thead><tr><th data-field='기관유형'>기관 유형</th><th class='n' data-field='수도권'>수도권</th><th class='n' data-field='충청권'>충청권</th><th class='n' data-field='호남제주권'>호남제주권</th><th class='n' data-field='영남강원권'>영남강원권</th><th class='n' data-field='합계'>합계</th></tr></thead>
           <tbody data-draw='matrix'></tbody>
         </table>
       </div>
     </section>
 
     <section class='card' id='hsub-card' data-embeddable>
-      <h2>병원급 세부 유형 × 지역 (모집 중)</h2>
+      <h2>병원급 세부 유형 × 권역 (모집 중)</h2>
       <p class='sub'>회복기 재활 전문병원과 수술 전문병원(관절·척추)을 따로 봅니다</p>
       <div class='tw'>
         <table data-source='hsub' data-row-key='병원세부'>
-          <thead><tr><th data-field='병원세부'>병원 세부 유형</th><th class='n' data-field='경기'>경기</th><th class='n' data-field='경북'>경북</th><th class='n' data-field='전북'>전북</th><th class='n' data-field='광주'>광주</th><th class='n' data-field='합계'>합계</th></tr></thead>
+          <thead><tr><th data-field='병원세부'>병원 세부 유형</th><th class='n' data-field='수도권'>수도권</th><th class='n' data-field='충청권'>충청권</th><th class='n' data-field='호남제주권'>호남제주권</th><th class='n' data-field='영남강원권'>영남강원권</th><th class='n' data-field='합계'>합계</th></tr></thead>
           <tbody data-draw='hsub'></tbody>
         </table>
       </div>
@@ -150,7 +150,7 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
   </section>
 
   <section class='card' id='big-card' data-embeddable>
-    <h2>종합병원·공공기관 공고 (경기·경북·전북·광주, 최근 90일)</h2>
+    <h2>종합병원·공공기관 공고 (전국, 최근 90일)</h2>
     <p class='sub'>'보건직'처럼 직종이 묶인 공고는 물리치료사 모집 여부를 공고문에서 확인하세요.</p>
     <div class='cnt' data-draw='big-count'>—</div>
     <div class='tw list'>
@@ -168,7 +168,7 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
         <option value='모집중'>모집 중만</option><option value=''>마감 포함</option>
       </select>
       <select class='dash-select' id='f-region' aria-label='지역'>
-        <option value=''>전체 지역</option><option>경기</option><option>경북</option><option>전북</option><option>광주</option><option value='4'>4개 지역 전체</option><option value='기타'>그 밖의 지역 (대학병원)</option>
+        <option value=''>전국</option><optgroup label='권역'><option>수도권</option><option>충청권</option><option>호남제주권</option><option>영남강원권</option></optgroup><optgroup label='시도'><option>서울</option><option>경기</option><option>인천</option><option>대전</option><option>세종</option><option>충북</option><option>충남</option><option>광주</option><option>전북</option><option>전남</option><option>제주</option><option>부산</option><option>대구</option><option>울산</option><option>경북</option><option>경남</option><option>강원</option></optgroup>
       </select>
       <select class='dash-select' id='f-org' aria-label='기관 유형'>
         <option value=''>전체 기관 유형</option><option>대학병원급</option><option>3차·종합병원급</option><option>공공기관</option><option>병원급</option><option>의원급</option><option>요양·복지시설</option><option>기타(센터·기업)</option>
@@ -214,7 +214,7 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
   <details id='notes'>
     <summary>분류 기준과 한계</summary>
     <ul>
-      <li><b>범위</b>: 경기·경북·전북·광주은 모든 기관, 그 밖의 시도는 대학병원 공고만 모읍니다. 위쪽 숫자와 표는 경기·경북·전북·광주 기준이고, '전국 대학병원' 칸만 전국입니다.</li>
+      <li><b>범위</b>: 전국 모든 기관의 물리치료사 공고를 모아 수도권(서울·경기·인천), 충청권(대전·세종·충북·충남), 호남제주권(광주·전북·전남·제주), 영남강원권(부산·대구·울산·경북·경남·강원)으로 묶었습니다. 사람인은 광주를 '전남광주'로 함께 표기해, 광주광역시 5개 구만 광주로 셉니다.</li>
       <li><b>대학병원급</b>: 기관명에 '대학교·대학병원·의과대학·세브란스'가 들어간 병원, 가천대 길병원, 인제대 백병원 (부설 노인전문·요양병원 제외).</li>
       <li><b>3차·종합병원급</b>: 대학 소속이 아닌 상급종합·종합병원. 사람인 업종이 '종합병원'이거나, 지역의 주요 종합병원 이름 목록에 있는 기관.</li>
       <li><b>공공기관</b>: 시립·도립·군립·국립, 의료원, 보건소, 공단, 보훈, 권역재활병원, 장애인·노인복지관(공립·위탁 포함).</li>
@@ -229,7 +229,8 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
 
 <script>
 window.PJ = {
-  R3: ['경기', '경북', '전북', '광주'],
+  KW: ['수도권', '충청권', '호남제주권', '영남강원권'],
+  KWOF: { 서울: '수도권', 경기: '수도권', 인천: '수도권', 대전: '충청권', 세종: '충청권', 충북: '충청권', 충남: '충청권', 광주: '호남제주권', 전북: '호남제주권', 전남: '호남제주권', 제주: '호남제주권', 부산: '영남강원권', 대구: '영남강원권', 울산: '영남강원권', 경북: '영남강원권', 경남: '영남강원권', 강원: '영남강원권' },
   ORGS: ['대학병원급', '3차·종합병원급', '공공기관', '병원급', '의원급', '요양·복지시설', '기타(센터·기업)'],
   HSUBS: ['회복기 재활 전문병원', '수술 전문병원(관절·척추)', '요양병원', '한방병원', '일반 병원'],
   SPECS: ['근골격계(도수)', '신경계', '노인·요양재활', '일반·기타'],
@@ -272,7 +273,7 @@ dash.calc('cls', {
         출처: r.source || '사람인',
         상태: r.status || '모집중',
         지역: r.region,
-        권역: ['경기', '경북', '전북', '광주'].includes(r.region) ? '4개 지역' : '그 밖의 지역',
+        권역: PJ.KWOF[r.region] || '미상',
         기관유형: o,
         병원세부: o === '병원급' ? hsub(a, r.sector || '') : '',
         분야: spec(a + ' ' + (r.sector || '')),
@@ -285,14 +286,14 @@ dash.calc('cls', {
 });
 
 dash.calc('kpi', {
-  title: '모집 중 공고 수 — 기관 유형별 (경기·경북·전북·광주 합계) + 전국 대학병원',
+  title: '모집 중 공고 수 — 기관 유형별 (전국) + 전국 대학병원(90일)',
   inputs: ['cls'],
   fn: (cls) => {
-    const open = cls.filter((r) => r.상태 === '모집중' && r.권역 === '4개 지역');
+    const open = cls.filter((r) => r.상태 === '모집중');
     const o = { 전체: open.length };
     for (const k of ['대학병원급', '3차·종합병원급', '공공기관', '병원급', '의원급', '요양·복지시설', '기타(센터·기업)']) o[k] = open.filter((r) => r.기관유형 === k).length;
     o.신입가능 = open.filter((r) => r.신입가능 === 'Y').length;
-    o.대형최근 = cls.filter((r) => r.권역 === '4개 지역' && ['대학병원급', '3차·종합병원급', '공공기관'].includes(r.기관유형)).length;
+    o.대형최근 = cls.filter((r) => ['대학병원급', '3차·종합병원급', '공공기관'].includes(r.기관유형)).length;
     const nat = cls.filter((r) => r.기관유형 === '대학병원급');
     o.전국대학 = nat.length;
     o.전국대학모집중 = nat.filter((r) => r.상태 === '모집중').length;
@@ -301,16 +302,16 @@ dash.calc('kpi', {
 });
 
 dash.calc('matrix', {
-  title: '모집 중 공고 수 — 기관 유형 × 지역 (경기·경북·전북·광주)',
+  title: '모집 중 공고 수 — 기관 유형 × 권역',
   inputs: ['cls'],
   fn: (cls) => {
-    const open = cls.filter((r) => r.상태 === '모집중' && r.권역 === '4개 지역');
-    const R = ['경기', '경북', '전북', '광주'];
+    const open = cls.filter((r) => r.상태 === '모집중');
+    const R = PJ.KW;
     const O = ['대학병원급', '3차·종합병원급', '공공기관', '병원급', '의원급', '요양·복지시설', '기타(센터·기업)', '합계'];
     return O.map((o) => {
       const sel = o === '합계' ? open : open.filter((r) => r.기관유형 === o);
       const row = { 기관유형: o };
-      for (const g of R) row[g] = sel.filter((r) => r.지역 === g).length;
+      for (const g of R) row[g] = sel.filter((r) => r.권역 === g).length;
       row.합계 = sel.length;
       return row;
     });
@@ -318,16 +319,16 @@ dash.calc('matrix', {
 });
 
 dash.calc('hsub', {
-  title: '모집 중 공고 수 — 병원급 세부 유형 × 지역',
+  title: '모집 중 공고 수 — 병원급 세부 유형 × 권역',
   inputs: ['cls'],
   fn: (cls) => {
-    const hos = cls.filter((r) => r.상태 === '모집중' && r.기관유형 === '병원급' && r.권역 === '4개 지역');
-    const R = ['경기', '경북', '전북', '광주'];
+    const hos = cls.filter((r) => r.상태 === '모집중' && r.기관유형 === '병원급');
+    const R = PJ.KW;
     const H = ['회복기 재활 전문병원', '수술 전문병원(관절·척추)', '요양병원', '한방병원', '일반 병원', '합계'];
     return H.map((h) => {
       const sel = h === '합계' ? hos : hos.filter((r) => r.병원세부 === h);
       const row = { 병원세부: h };
-      for (const g of R) row[g] = sel.filter((r) => r.지역 === g).length;
+      for (const g of R) row[g] = sel.filter((r) => r.권역 === g).length;
       row.합계 = sel.length;
       return row;
     });
@@ -340,8 +341,8 @@ dash.calc('spec', {
   fn: (cls) => {
     const S = ['근골격계(도수)', '신경계', '노인·요양재활', '일반·기타'];
     const out = [];
-    for (const t of ['병원급', '의원급']) for (const g of ['경기', '경북', '전북', '광주']) {
-      const sel = cls.filter((r) => r.상태 === '모집중' && r.기관유형 === t && r.지역 === g);
+    for (const t of ['병원급', '의원급']) for (const g of PJ.KW) {
+      const sel = cls.filter((r) => r.상태 === '모집중' && r.기관유형 === t && r.권역 === g);
       const row = { 행: t + ' ' + g, 구분: t, 지역: g, 합계: sel.length };
       for (const s of S) row[s] = sel.filter((r) => r.분야 === s).length;
       out.push(row);
@@ -355,7 +356,7 @@ dash.calc('nat', {
   inputs: ['cls'],
   fn: (cls) => {
     const u = cls.filter((r) => r.기관유형 === '대학병원급');
-    const SD = ['서울', '경기', '인천', '강원', '대전', '세종', '충북', '충남', '광주', '전북', '전남', '대구', '경북', '부산', '울산', '경남', '제주'];
+    const SD = Object.keys(PJ.KWOF);
     return SD.map((s) => {
       const sel = u.filter((r) => r.지역 === s);
       return { 시도: s, 모집중: sel.filter((r) => r.상태 === '모집중').length, 마감: sel.filter((r) => r.상태 !== '모집중').length, 합계: sel.length };
@@ -380,7 +381,7 @@ dash.calc('nat', {
   };
   document.querySelectorAll('#kpi .tile').forEach((el) => {
     const nat = !!el.querySelector('[data-draw=k-nat]'); const org = el.dataset.org || '';
-    clickable(el, () => PJ.pick(nat ? { org: '대학병원급', status: '' } : { org: org, region: '4' }), (nat ? '전국 대학병원' : (org || '모집 중 전체')) + ' 공고 목록 보기');
+    clickable(el, () => PJ.pick(nat ? { org: '대학병원급', status: '' } : { org: org }), (nat ? '전국 대학병원' : (org || '모집 중 전체')) + ' 공고 목록 보기');
   });
   dash.onData(() => {
     document.querySelectorAll('[data-org]').forEach((el) => el.style.setProperty('--c', orgC(el.dataset.org)));
@@ -400,7 +401,7 @@ dash.calc('nat', {
     const o = k.data[0], tot = m.data.find((r) => r.기관유형 === '합계');
     const hv = (n) => (h.data.find((r) => r.병원세부 === n) || {}).합계 || 0;
     const top = ['병원급', '의원급', '요양·복지시설'].sort((a, b) => o[b] - o[a])[0];
-    el.textContent = `경기·경북·전북·광주에서 모집 중인 공고 ${fmt(o.전체)}건 (경기 ${fmt(tot.경기)}, 경북 ${fmt(tot.경북)}, 전북 ${fmt(tot.전북)}, 광주 ${fmt(tot.광주)}). ` +
+    el.textContent = `전국에서 모집 중인 공고 ${fmt(o.전체)}건 (${PJ.KW.map((g) => g + ' ' + fmt(tot[g])).join(', ')}). ` +
       `${top}이 가장 많고, 병원급 중 회복기 재활 전문병원 ${fmt(hv('회복기 재활 전문병원'))}건, 수술 전문병원 ${fmt(hv('수술 전문병원(관절·척추)'))}건입니다. ` +
       `전국 대학병원 공고는 최근 90일 ${fmt(o.전국대학)}건이고 지금 모집 중인 것은 ${fmt(o.전국대학모집중)}건입니다.`;
   });
@@ -408,11 +409,11 @@ dash.calc('nat', {
   const countTable = (src, keyField, colorOf, toF) => (tb) => {
     const m = dash.data(src);
     if (m.status !== 'ok') {
-      const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 5;
+      const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 6;
       td.textContent = m.status === 'error' ? '불러오지 못했습니다' : '—'; tr.append(td); tb.replaceChildren(tr); return;
     }
     const body = m.data.filter((r) => r[keyField] !== '합계');
-    const max = Math.max(1, ...body.flatMap((r) => [r.경기, r.경북, r.전북, r.광주]));
+    const max = Math.max(1, ...body.flatMap((r) => PJ.KW.map((g) => r[g])));
     tb.replaceChildren(...m.data.map((r) => {
       const tr = document.createElement('tr'); const isTot = r[keyField] === '합계'; if (isTot) tr.className = 'tot';
       const name = document.createElement('td'); const wrap = document.createElement('span'); wrap.className = 'rowname';
@@ -427,12 +428,12 @@ dash.calc('nat', {
       const totTd = document.createElement('td'); totTd.className = 'n'; totTd.textContent = fmt(r.합계);
       if (r.합계 > 0) clickable(totTd, () => PJ.pick(toF(r, '')), r[keyField] + ' 전체 공고 보기');
       clickable(name, () => PJ.pick(toF(r, '')), r[keyField] + ' 공고 보기');
-      tr.append(name, c(r.경기, '경기'), c(r.경북, '경북'), c(r.전북, '전북'), c(r.광주, '광주'), totTd);
+      tr.append(name, ...PJ.KW.map((g) => c(r[g], g)), totTd);
       return tr;
     }));
   };
-  dash.draw('matrix', countTable('matrix', '기관유형', orgC, (r, g) => ({ org: r.기관유형 === '합계' ? '' : r.기관유형, region: g || '4' })));
-  dash.draw('hsub', countTable('hsub', '병원세부', hsubC, (r, g) => ({ org: '병원급', hsub: r.병원세부 === '합계' ? '' : r.병원세부, region: g || '4' })));
+  dash.draw('matrix', countTable('matrix', '기관유형', orgC, (r, g) => ({ org: r.기관유형 === '합계' ? '' : r.기관유형, region: g || '' })));
+  dash.draw('hsub', countTable('hsub', '병원세부', hsubC, (r, g) => ({ org: '병원급', hsub: r.병원세부 === '합계' ? '' : r.병원세부, region: g || '' })));
 
   dash.draw('spec-legend', (box) => {
     box.replaceChildren(...PJ.SPECS.map((s) => {
@@ -519,7 +520,7 @@ dash.calc('nat', {
     }));
   });
 
-  const bigRows = () => { const c = dash.data('cls'); return c.status === 'ok' ? c.data.filter((r) => r.권역 === '4개 지역' && ['3차·종합병원급', '공공기관'].includes(r.기관유형)).sort(byOpen) : null; };
+  const bigRows = () => { const c = dash.data('cls'); return c.status === 'ok' ? c.data.filter((r) => ['3차·종합병원급', '공공기관'].includes(r.기관유형)).sort(byOpen) : null; };
   dash.draw('big-count', (el) => { const rows = bigRows(); el.textContent = rows ? `${fmt(rows.length)}건 · 모집 중 ${fmt(rows.filter((r) => r.상태 === '모집중').length)}건` : '—'; });
   dash.draw('big', (tb) => {
     const rows = bigRows(); if (!rows) { tb.replaceChildren(); return; }
@@ -543,7 +544,7 @@ dash.calc('nat', {
   const rs = document.getElementById('f-reset'); if (rs) rs.addEventListener('click', () => PJ.pick({}));
   const filtered = () => {    const c = dash.data('cls'); if (c.status !== 'ok') return null;
     const f = PJ.f;
-    const rg = (r) => !f.region || (f.region === '기타' ? r.권역 === '그 밖의 지역' : f.region === '4' ? r.권역 === '4개 지역' : r.지역 === f.region);
+    const rg = (r) => !f.region || r.권역 === f.region || r.지역 === f.region;
     return c.data.filter((r) => (!f.status || r.상태 === f.status) && rg(r) && (!f.org || r.기관유형 === f.org) &&
       (!f.hsub || r.병원세부 === f.hsub) && (!f.spec || r.분야 === f.spec) && (!f.src || r.출처 === f.src) && (!f.neu || r.신입가능 === 'Y'));
   };
