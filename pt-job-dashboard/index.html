@@ -89,7 +89,7 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
 
   <section id='kpi' data-embeddable>
     <h2>기관 규모별 모집 중인 공고 (전국)</h2>
-    <p class='sub'>사람인·인크루트·잡알리오·클린아이 잡플러스·대학병원 채용 사이트·나라일터(공무원)를 합쳐 중복을 뺀 공고 (매일 다시 수집). 권역: 수도권(서울·경기·인천), 충청권(대전·세종·충북·충남), 호남제주권(광주·전북·전남·제주), 영남강원권(부산·대구·울산·경북·경남·강원). 색은 아래 모든 표·목록에서 같은 기관 유형을 뜻합니다. <b>칸이나 표의 숫자를 누르면 아래 '전체 공고 목록'에 그 공고만 모입니다.</b></p>
+    <p class='sub'>사람인·인크루트·잡알리오·클린아이 잡플러스·대학병원 채용 사이트·나라일터(공무원)·대한물리치료사협회 구인(KPTA)을 합쳐 중복을 뺀 공고 (매일 다시 수집). 권역: 수도권(서울·경기·인천), 충청권(대전·세종·충북·충남), 호남제주권(광주·전북·전남·제주), 영남강원권(부산·대구·울산·경북·경남·강원). 색은 아래 모든 표·목록에서 같은 기관 유형을 뜻합니다. <b>칸이나 표의 숫자를 누르면 아래 '전체 공고 목록'에 그 공고만 모입니다.</b></p>
     <div class='tiles'>
       <div class='card tile'><div class='lab'>모집 중 전체</div><div class='num dash-skeleton' data-draw='k-total' data-source='kpi' data-field='전체' data-row='0'>—</div></div>
       <div class='card tile' data-org='대학병원급'><div class='lab'><i class='dot'></i>대학병원급</div><div class='num dash-skeleton' data-draw='k-univ' data-source='kpi' data-field='대학병원급' data-row='0'>—</div></div>
@@ -195,7 +195,7 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
         <option value=''>전체 분야</option><option>근골격계(도수)</option><option>신경계</option><option>노인·요양재활</option><option>일반·기타</option>
       </select>
       <select class='dash-select' id='f-src' aria-label='출처'>
-        <option value=''>전체 출처</option><option>사람인</option><option>인크루트</option><option>잡알리오</option><option>클린아이</option><option>병원 채용사이트</option><option>나라일터</option>
+        <option value=''>전체 출처</option><option>사람인</option><option>인크루트</option><option>잡알리오</option><option>클린아이</option><option>병원 채용사이트</option><option>나라일터</option><option>KPTA</option>
       </select>
       <select class='dash-select' id='f-new' aria-label='경력'>
         <option value=''>경력 전체</option><option value='y'>신입 지원 가능</option>
@@ -245,6 +245,7 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
       <li><b>분야</b>: 신경계 = 신경계·뇌졸중·재활(의학과)병원·소아·로봇 등 / 노인·요양재활 = 요양병원·노인전문 / 근골격계 = 도수·정형·통증·척추·관절·재활의학과의원·한방병원 등 / 나머지는 일반·기타.</li>
       <li>사람인·인크루트는 현재 올라 있는 공고, 잡알리오·클린아이·병원 채용 사이트는 최근 90일 공고(마감 포함)입니다. 작업치료사·언어재활사·심리사만 뽑는 공고는 뺐습니다.</li>
       <li><b>급여</b>: 사람인·인크루트에 적힌 금액입니다. 1,000만원 이상은 연봉, 100~999만원은 월급으로 보고 정렬할 때 ×12로 연봉 환산합니다. 원 단위 금액은 시급·일당·방문 건당이 섞여 있어 따로 묶어 그 뒤에 놓고, 급여를 적지 않은 공고(면접 후 결정 등)는 맨 뒤입니다.</li>
+      <li><b>KPTA</b>: 대한물리치료사협회 취업센터의 모집 중 공고(최근 90일 등록)입니다. 협회 허락 범위에 따라 기관명·지역·경력·마감일만 옮겼습니다. 같은 기관 공고가 다른 출처에 있으면 그쪽과 합쳤고, 없으면 제목을 누르면 그 기관 이름으로 인터넷 검색한 결과가 열립니다. 협회 표기가 '전남광주통합특별시'인 공고는 기관명에 '광주'가 있으면 광주, 아니면 전남으로 셉니다.</li>
       <li>같은 공고가 여러 곳에 올라온 경우 한 건으로 셉니다. 키워드 자동 분류라 일부는 잘못 분류될 수 있습니다.</li>
     </ul>
   </details>
