@@ -89,7 +89,7 @@ window.d3={format:function(){return function(n){return Number(n||0).toLocaleStri
 
   <section id='kpi' data-embeddable>
     <h2>기관 규모별 모집 중인 공고 (전국)</h2>
-    <p class='sub'>사람인·인크루트·잡알리오·클린아이 잡플러스·대학병원 채용 사이트·나라일터(공무원)를 합쳐 중복을 뺀 공고 (3일마다 다시 수집). 권역: 수도권(서울·경기·인천), 충청권(대전·세종·충북·충남), 호남제주권(광주·전북·전남·제주), 영남강원권(부산·대구·울산·경북·경남·강원). 색은 아래 모든 표·목록에서 같은 기관 유형을 뜻합니다. <b>칸이나 표의 숫자를 누르면 아래 '전체 공고 목록'에 그 공고만 모입니다.</b></p>
+    <p class='sub'>사람인·인크루트·잡알리오·클린아이 잡플러스·대학병원 채용 사이트·나라일터(공무원)를 합쳐 중복을 뺀 공고 (매일 다시 수집). 권역: 수도권(서울·경기·인천), 충청권(대전·세종·충북·충남), 호남제주권(광주·전북·전남·제주), 영남강원권(부산·대구·울산·경북·경남·강원). 색은 아래 모든 표·목록에서 같은 기관 유형을 뜻합니다. <b>칸이나 표의 숫자를 누르면 아래 '전체 공고 목록'에 그 공고만 모입니다.</b></p>
     <div class='tiles'>
       <div class='card tile'><div class='lab'>모집 중 전체</div><div class='num dash-skeleton' data-draw='k-total' data-source='kpi' data-field='전체' data-row='0'>—</div></div>
       <div class='card tile' data-org='대학병원급'><div class='lab'><i class='dot'></i>대학병원급</div><div class='num dash-skeleton' data-draw='k-univ' data-source='kpi' data-field='대학병원급' data-row='0'>—</div></div>
@@ -655,7 +655,7 @@ dash.calc('nat', {
 fetch('data.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
   dash._load(d.rows||[]);
   var t=d.updated?new Date(d.updated):null;
-  document.getElementById('upd').textContent='마지막 수집: '+(t?t.toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}):'—')+' · 3일마다 자동 갱신 · 출처: '+(d.sources||'');
+  document.getElementById('upd').textContent='마지막 수집: '+(t?t.toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}):'—')+' · 매일 자동 갱신 · 출처: '+(d.sources||'');
 }).catch(function(){dash._fail();document.getElementById('upd').textContent='데이터를 불러오지 못했습니다.';});
 </script>
 </body>
